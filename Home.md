@@ -10,3 +10,6 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * Customizing the chat format
 * Using commands to hook into other plugins
 * Working with the API
+
+### Contributing
+* Collaboration guide and expectations
