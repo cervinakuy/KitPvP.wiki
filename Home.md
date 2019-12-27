@@ -8,4 +8,5 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 ### Other
 * Troubleshooting issues
 * Customizing the chat format
+* Using commands to hook into other plugins
 * Working with the API
