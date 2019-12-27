@@ -2,7 +2,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 
 ### Tutorials
 * [Installation](https://github.com/cervinakuy/KitPvP/wiki/Installation)
-* Creating a kit
+* [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
 * Creating an ability
 
 ### Other
