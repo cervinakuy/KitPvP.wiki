@@ -12,7 +12,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * Working with the API
 
 ### Contributing
-* Collaboration guide and expectations
+* [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/wiki/Collaboration-guide-and-expectations)
 
 ### Useful Links
 * [1.8 sounds](http://pastebin.com/d2jdWHdb)
