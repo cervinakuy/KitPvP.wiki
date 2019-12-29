@@ -17,3 +17,4 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 ### Useful Links
 * [1.8 sounds](http://pastebin.com/d2jdWHdb)
 * [1.9+ sounds](http://pastebin.com/dvg2iV8L)
+* [Potion Effect names](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
