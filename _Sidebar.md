@@ -4,7 +4,7 @@
 * [Creating an ability](https://github.com/cervinakuy/KitPvP/wiki/Creating-an-ability)
 
 ### Other
-* Troubleshooting issues
+* [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * Customizing the chat format
 * Using commands to hook into other plugins
 * Working with the API
