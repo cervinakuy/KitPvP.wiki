@@ -23,4 +23,4 @@ If any of the above solutions did not fix your issue, please concisely describe 
 * [Support Discord](https://discord.gg/GtXQKZ6)
 * [Report an issue](https://github.com/cervinakuy/KitPvP/issues)
 * [Discussion Page](https://www.spigotmc.org/threads/kitpvp-1-8-1-15-custom-kits-scoreboard-gui-levels-kill-streaks-abilities-more.168216/)
-* [Private message the developer](http://denofangels.com/conversations/add?to=Cervinakuy)
+* [Private message the developer](https://spigotmc.org/conversations/add?to=Cervinakuy)
