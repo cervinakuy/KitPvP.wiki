@@ -1,4 +1,5 @@
 ### Permissions
+### Commands
 * **kp.command.reload** Give access to /kp reload
 * **kp.command.addspawn** Gives access to /kp addspawn
 * **kp.command.delspawn** Gives access to /kp delspawn
@@ -11,6 +12,7 @@
 * **kp.command.delete** Gives access to /kp delete name
 * **kp.command.kits** Gives access to /kp kits
 * **kp.command.preview** Gives access to /kp preview kitName
+### Kits
 * **kp.kit.fighter** Gives access to the Fighter Kit
 * **kp.kit.archer** Gives access to the Archer Kit
 * **kp.kit.tank** Gives access to the Tank Kit
@@ -23,6 +25,7 @@
 * **kp.kit.thunderbolt** Gives access to the Thunderbolt Kit
 * **kp.kit.vampire** Gives access to the Vampire Kit
 * **kp.kit.<custom kit name here>** Gives access to a custom kit
+### Kit ability
 * **kp.ability.fighter** Gives access to Fighter's Kit Ability
 * **kp.ability.archer** Gives access to Archer's Kit Ability
 * **kp.ability.tank** Gives access to Tank's Kit Ability
@@ -35,6 +38,7 @@
 * **kp.ability.thunderbolt** Gives access to the Thunderbolt's Kit Abililty
 * **kp.ability.vampire** Gives access to the Vampire's Kit Ability
 * **kp.ability.<custom kit name here>** Give access to custom kit ability
+### Gameplay
 * **kp.arena.blockbreaking** Allows players with this permission to break blocks
 * **kp.arena.blockplacing** Allows players with this permission to place blocks
 * **kp.arena.itemdropping** Allows players with this permission to drop items
