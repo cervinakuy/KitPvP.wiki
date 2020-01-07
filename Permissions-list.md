@@ -24,7 +24,7 @@
 * **kp.kit.ninja** Gives access to the Ninja Kit
 * **kp.kit.thunderbolt** Gives access to the Thunderbolt Kit
 * **kp.kit.vampire** Gives access to the Vampire Kit
-* **kp.kit.<custom kit name here>** Gives access to a custom kit
+* **kp.kit.[custom kit name here]** Gives access to a custom kit
 ### Kit ability
 * **kp.ability.fighter** Gives access to Fighter's Kit Ability
 * **kp.ability.archer** Gives access to Archer's Kit Ability
@@ -37,7 +37,7 @@
 * **kp.ability.ninja** Gives access to the Ninja's Kit Ability
 * **kp.ability.thunderbolt** Gives access to the Thunderbolt's Kit Abililty
 * **kp.ability.vampire** Gives access to the Vampire's Kit Ability
-* **kp.ability.<custom kit name here>** Give access to custom kit ability
+* **kp.ability.[custom kit name here]** Give access to custom kit ability
 ### Gameplay
 * **kp.arena.blockbreaking** Allows players with this permission to break blocks
 * **kp.arena.blockplacing** Allows players with this permission to place blocks
