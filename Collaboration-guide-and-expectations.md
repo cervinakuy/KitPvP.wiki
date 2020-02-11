@@ -8,7 +8,7 @@ Before you begin any work towards a feature, change, or fix, please discuss it w
 * Use logical and simple variable names
 * Try to keep consistent formatting with the rest of the repository
 * Avoid including any local or IDE files in your commits
-* Do not attempt any to include any malicious or dangerous code
+* Do not attempt to include any malicious or dangerous code
 * Be respectful of other code that is not your own, and provide suggestions rather than personal attacks
 
 
