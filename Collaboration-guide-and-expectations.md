@@ -11,5 +11,7 @@ Before you begin any work towards a feature, change, or fix, please discuss it w
 * Do not attempt to include any malicious or dangerous code
 * Be respectful of other code that is not your own, and provide suggestions rather than personal attacks
 
+### Git Conventions
+* Use `git mv` or the equivalent on your development platform when relocating or renaming files to maintain correct file tracking
 
 This page will be updated regularly as needed with more details.
