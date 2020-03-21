@@ -10,6 +10,7 @@ Before you begin any work towards a feature, change, or fix, please discuss it w
 * Avoid including any local or IDE files in your commits
 * Do not attempt to include any malicious or dangerous code
 * Be respectful of other code that is not your own, and provide suggestions rather than personal attacks
+* Do not add hidden credits for code you contribute, you are already credited through GitHub
 
 ### Git Conventions
 * Use `git mv` or the equivalent on your development platform when relocating or renaming files to maintain correct file tracking
