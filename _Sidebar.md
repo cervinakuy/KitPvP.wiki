@@ -10,4 +10,4 @@
 * Working with the API
 
 ### Contributing
-* [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/wiki/Collaboration-guide-and-expectations)
+* [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/blob/master/.github/CONTRIBUTING.md)
