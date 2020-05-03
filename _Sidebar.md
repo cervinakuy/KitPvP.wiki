@@ -6,6 +6,7 @@
 ### Other
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Customizing the chat format](https://github.com/cervinakuy/KitPvP/wiki/Customizing-the-chat-format)
+* [Creating custom arena items](https://github.com/cervinakuy/KitPvP/wiki/Creating-custom-arena-items)
 * Using commands to hook into other plugins
 * Working with the API
 
