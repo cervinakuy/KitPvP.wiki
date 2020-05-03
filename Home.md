@@ -9,6 +9,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * Configuring permissions
 * [Customizing the chat format](https://github.com/cervinakuy/KitPvP/wiki/Customizing-the-chat-format)
+* [Creating custom arena items](https://github.com/cervinakuy/KitPvP/wiki/Creating-custom-arena-items)
 * Using commands to hook into other plugins
 * Working with the API
 
