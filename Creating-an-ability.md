@@ -25,7 +25,7 @@ To give more uses for an ability item, all you have to do is specify an amount i
 ### Other ability options
 * `Message` is a message that is sent to the player upon use
 * `Sound` is a sound that is played to the player upon use, list of sounds can be found on the [Wiki home page](https://github.com/cervinakuy/KitPvP/wiki)
-* `Potions` are the potion effects given to the player upon use, which supports using vanilla potion effect names
+* `Effects` are the potion effects given to the player upon use, which supports using vanilla potion effect names
 * `Commands` are the commands run upon use, following the same commands format as used in the rest of the plugin with customizable console & players commands with support for PlaceholderAPI placeholders
 
 ### Creating "special" abilities
