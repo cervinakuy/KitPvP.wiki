@@ -22,3 +22,9 @@ The above command section is enabled, and runs two commands: `/spawn` from the p
   * Please note the use of single quotes (`'`), and NOT double quotes, these must be included otherwise the plugin will not be able to interpret your command
   * There must also be a space after your sender in your command, for instance: `console: say hello` NOT `console:say hello`
   * Do NOT include `/` in your command (ex: `player: /say`), otherwise your command will not run
+
+**Sample usages**
+* Commands can serve various purposes, and implement features into your KitPvP that are otherwise not provided, for instance:
+  * Giving / taking money on kill / death (ex: `'console: eco give %player% 5'`)
+  * Clearing a player's inventory at any time (ex: `'console: clear %player%'`)
+  * etc.
