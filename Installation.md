@@ -1,5 +1,5 @@
 ### Setup
-As of right now, the plugin only officially supports Spigot servers from 1.8 to 1.15, but may work on other platforms such as Paper for the same corresponding versions. Bukkit is completely unsupported.
+As of right now, the plugin only officially supports Spigot servers from 1.8 to 1.16, but may work on other platforms such as Paper for the same corresponding versions. Bukkit is completely unsupported.
 * Download the latest KitPvP.jar from the plugin page
   * If you would like to use [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) from other plugins in KitPvP's config files, you should additionally download the latest version of [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 * Place the KitPvP.jar and optional PlaceholderAPI.jar in your plugins folder and completely restart your server
