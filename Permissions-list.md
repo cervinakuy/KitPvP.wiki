@@ -16,8 +16,8 @@
 * **kp.command.preview** Gives access to /kp preview [kit name]
 
 ### Kits
-* **kp.kit.<kit name>** Example: kp.kit.fighter gives access to the Fighter Kit
-* **kp.ability.<kit name>** Example: kp.ability.fighter gives access to the Fighter Kit ability
+* **kp.kit.(kit name)** Example: kp.kit.fighter gives access to the Fighter Kit
+* **kp.ability.(kit name)** Example: kp.ability.fighter gives access to the Fighter Kit ability
 
 ### Gameplay
 * **kp.arena.blockbreaking** Allows players with this permission to break blocks
@@ -28,4 +28,4 @@
 * **kp.arrowmessage** Displays the health of your opponent if shot is successful
 * **kp.arrowreturn** Gives an arrow back to the shooter if shot was successful and hit a player
 * **kp.cooldownbypass** Players with this permission bypass any kit cooldown
-* **kp.levelbypass.<level>** Players with this permission bypass up to a certain kit level
+* **kp.levelbypass.(level)** Players with this permission bypass up to a certain kit level
