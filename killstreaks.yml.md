@@ -1,4 +1,3 @@
-### Description
 Killstreaks allow for events to be run on a certain kill count being reached (killstreak), or on a certain kill count being lost (endstreak).
 
 **Documented Sample Configuration**
