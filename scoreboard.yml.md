@@ -1,4 +1,4 @@
-### Sample scoreboard.yml
+### Documented Sample scoreboard.yml
 ```
 Scoreboard:
   General:
