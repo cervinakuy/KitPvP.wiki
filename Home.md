@@ -8,6 +8,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 ### Files
 * [killstreaks.yml](https://github.com/cervinakuy/KitPvP/wiki/killstreaks.yml)
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
+* [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
 
 ### Other
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
