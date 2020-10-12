@@ -12,8 +12,8 @@ Levels:
   Levels:
     1:
       Prefix: '&7Level %level%'
-      Commands: # commands run ONLY on leveling up to this level, supports %level% and PlaceholderAPI placeholders
-        - 'player: sample command run from player'
+      Commands: # commands run ONLY on leveling up to this level (level 1)
+        - 'player: sample command run from player' # supports %level% and PlaceholderAPI placeholders
     2:
       Prefix: '&7Level %level%'
     3:
