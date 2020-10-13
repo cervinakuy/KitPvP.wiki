@@ -40,3 +40,29 @@ Chat:
 ```
 
 - To display rank prefixes, install PlaceholderAPI and Vault, then run `/papi ecloud download Vault`. Afterwards, simply add `%vault_prefix%` anywhere in the chat format, and it will display the prefix
+
+# Combat Section
+```
+Combat:
+  HitSound:
+    Sound: BLAZE_HIT
+    Pitch: 1
+    Enabled: true
+  ArrowHit:
+    Message: '%prefix% &b%player% &7is on &c%health%&7.'
+    Enabled: true
+  ArrowReturn:
+    ItemName: '&eReturnable Arrow'
+    NoSpace: '%prefix% &cYou must have at least one slot open in your inventory for you to receive your arrow for your successful shot.'
+    Enabled: true
+```
+#### HitSound
+The sound played on every player hit, with customizable pitch, and toggleable.
+
+#### ArrowHit
+The message sent to a shooter when an arrow shot hits another player, informing them of their target's health, also toggleable, and requiring the permission kp.arrowmessage to display.
+
+#### ArrowReturn
+The feature to reward a successful arrow shot with another arrow to the shooter's inventory, toggleable, and requiring the permission kp.arrowreturn. NoSpace is sent when the shooter does not have an inventory slot available.
+
+# T
