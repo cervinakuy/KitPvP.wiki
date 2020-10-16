@@ -65,4 +65,64 @@ The message sent to a shooter when an arrow shot hits another player, informing 
 #### ArrowReturn
 The feature to reward a successful arrow shot with another arrow to the shooter's inventory, toggleable, and requiring the permission kp.arrowreturn. NoSpace is sent when the shooter does not have an inventory slot available.
 
-# T
+# Kill Section
+
+```
+Kill:
+  SoupReward:
+    NoSpace: '%prefix% &c%amount% soups could not be added to your full inventory.'
+    Amount: 1
+    Delay: 0
+    Enabled: true
+  Commands: []
+```
+
+#### SoupReward
+Upon player kill, the killer receives soup as a reward. Requires permission kp.soupreturn.
+
+`NoSpace` the message sent if the player does not have enough space for the soups in their inventory\
+`Amount` amount of soups to give the player\
+`Delay` delay in seconds to receive the soup after the kill\
+`Enabled` whether the feature is enabled
+
+#### Commands
+Standard command section run upon a kill, but **does not** support %player%, only %killer%.
+
+# Death Section
+
+```
+Death:
+  Title:
+    Title: '&c&lYOU DIED!'
+    Subtitle: '&7You will respawn in %seconds% seconds.'
+    Time: 5
+    Message: '%prefix% &7Respawning...'
+  Sound:
+    Sound: AMBIENCE_THUNDER
+    Pitch: 1
+    Enabled: false
+  Commands: []
+  Messages:
+    Player: '%prefix% &b%victim% &7was killed by &b%killer% &7(&c%killer_health%&7).'
+    Shot: '%prefix% &b%victim% &7was shot by &b%killer% &7(&c%killer_health%&7).'
+    Fall: '%prefix% &b%victim% &7fell to their doom.'
+    Void: '%prefix% &b%victim% &7died from the void.'
+    Fire: '%prefix% &b%victim% &7died from fire.'
+    Explosion: '%prefix% &b%victim% &7blew up.'
+    Unknown: '%prefix% &b%victim% &7died.'
+    Enabled: true
+```
+
+- To customize the respawn cooldown, modify the `Time` option
+- The commands in this section should use %victim%, not %player%
+
+# Respawn Section
+
+```
+Respawn:
+  Commands: []
+```
+
+#### Commands
+Standard command section run upon player respawn, use %player% for the player name.
+
