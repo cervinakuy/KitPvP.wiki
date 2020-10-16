@@ -1,4 +1,7 @@
+Link to the config.yml in resources
+
 (under construction for 2.1.6, NOT accurate to 2.1.5)
+
 
 # Items Section
 ```
@@ -208,20 +211,75 @@ Arena:
   DeathParticles: true
 ```
 
-`ClearPotionEffectsOnJoin` whether to clear potion effects on arena join\
-`ClearInventoryOnJoin` whether to clear inventory on arena join\
-`ClearInventoryOnLeave` whether to clear inventory on arena leave\
-`ClearInventoryOnRespawn` whether to clear inventory on respawn in the arena\
-`ClearInventoryOnKit` whether to clear inventory on kit selection\
-`ClearKitOnCommandSpawn` whether to clear kit after teleported to spawn using /kp spawn or /spawn\
-`PreventBlockBreaking` to prevent block breaking in the arena, bypass permission kp.arena.blockbreaking\
-`PreventBlockPlacing` to prevent block placing in the arena, bypass permission kp.arena.blockplacing\
-`PreventHunger` whether to prevent hunger loss in the arena\
-`PreventItemDropping` whether to prevent item dropping in the arena, bypass permission kp.arena.itemdropping\
-`PreventItemDurabilityDamage` whether to prevent item durability damage, or make all items unbreakable\
-`PreventChestOpen` whether to prevent chests from opening in the arena\
-`PreventFallDamage` whether to prevent fall damage in the arena\
+#### ClearPotionEfffectsOnJoin
+Whether to clear potion effects on arena join.
 
+#### ClearInventoryOnJoin
+Whether to clear inventory on arena join.
+
+#### ClearInventoryOnRespawn
+Whether to clear inventory on respawn in an arena.
+
+#### ClearInventoryOnKit
+Whether to clear inventory on kit selection.
+
+#### ClearKitOnCommandSpawn
+Whether to clear kit after teleported to spawn using /kp spawn or /spawn.
+
+#### PreventBlockBreaking
+Whether to prevent block breaking in an arena.\
+Bypass permission: kp.arena.blockbreaking
+
+#### PreventBlockPlacing
+Whether to prevent block placing in an arena.\
+Bypass permission: kp.arena.blockplacing
+
+#### PreventItemDropping
+whether to prevent item dropping in an arena.\
+Bypass permission: kp.arena.itemdropping
+
+#### PreventHunger
+Whether to prevent hunger loss in an arena.
+
+#### PreventItemDurabilityDamage
+Whether to prevent item durability damage, or make all items unbreakable in an arena.
+
+#### PreventChestOpen
+Whether to prevent chests from opening in an arena.
+
+#### PreventFallDamage
+Whether to prevent fall damage in an arena.
+
+#### PreventDeathDrops
+Whether to prevent player items from being dropped upon a player's death in an arena.
+
+#### KeepWeatherAtSunny
+Whether to keep the weather at sunny in an arena.
+
+#### GiveItemsOnClear
+Whether to give items (from the `Items` section, ex: kit item, leave item) on /kp clear.
+
+#### GiveItemsOnRespawn
+Whether to give items (from the `Items` section, ex: kit item, leave item) on respawn in an arena.
+
+#### GiveItemsOnJoin
+Whether to give items (from the `Items` section, ex: kit item, leave item) on arena join.
+
+#### NoKitProtection
+Whether to prevent players with kits and without kits from hurting each other. Only players with kits will be able to hurt other players 
+with kits. Players without kits will not be able to hurt anyone. This system can be disabled entirely by disabling this option, and this option is only applicable in an arena.
+
+#### FancyDeath
+Whether to put a player in spectator mode and enable a respawn cooldown after death in an arena.
+
+#### ResetKillStreakOnLeave
+Whether to reset a player's kill streak after leaving an arena or server.
+
+#### ToSpawnOnJoin
+Whether to teleport a player to the arena spawn upon arena join.
+
+#### DeathParticles
+Whether to spawn red particles at a player's death point in an arena.
 
 # Spawn Section
 ```
