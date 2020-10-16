@@ -126,3 +126,106 @@ Respawn:
 #### Commands
 Standard command section run upon player respawn, use %player% for the player name.
 
+# PlayerTracker section
+
+```
+PlayerTracker:
+  Name: '&aPlayer Tracker'
+  Message: '&b&lTarget: &3%nearestplayer% &b&lDistance: &3%distance%'
+  NoneOnline: '&cNo Players Online'
+  TrackBelowY: 128
+```
+`Name` name of the player tracker item\
+`Message` the message shown on the compass when tracking begins\
+`NoneOnline` the message shown on the compass when no other players are found in the arena\
+`TrackBelowY` for servers with high spawns, this option makes the tracker only track below a certain y-coordinate to avoid tracking players outside of the arena
+
+# Soups Section
+```
+Soups:
+  Name: '&aRegenerative Soups &7(Right Click)'
+  RegenAmount: 6
+  RemoveAfterUse: true
+  Lore:
+  - '&7Use this item to regain health.'
+  Sound: EAT
+  Pitch: 1
+  Enabled: true
+```
+`Name` name of the soup item\
+`RegenAmount` the amount of health to give when using a soup. 1 = half a heart, therefore 6 = 3 hearts\
+`RemoveAfterUse` whether to remove the soup entirely from the inventory after use, or to place an empty soup (bowl)\
+`Lore` lore of the soup item\
+`Sound` sound played to the player when a soup is used
+`Pitch` pitch of the sound
+`Enabled` whether soups are enabled
+
+# TNT Section
+```
+TNT:
+  Name: '&aThrowable TNT &7(Right Click)'
+  Enabled: true
+```
+
+# Commands Section
+```
+Storage:
+  Type: YAML
+  MySQL:
+    Host: planetgallium.com
+    Database: kitpvp
+    Table: kitpvp_userdata
+    Port: 3306
+    Username: walrus
+    Password: supersecretpassword
+```
+
+# Arena Section
+```
+Arena:
+  ClearPotionEffectsOnJoin: true
+  ClearInventoryOnJoin: true
+  ClearInventoryOnLeave: false
+  ClearInventoryOnRespawn: true
+  ClearInventoryOnKit: true
+  ClearKitOnCommandSpawn: true
+  PreventBlockBreaking: true
+  PreventBlockPlacing: true
+  PreventHunger: true
+  PreventItemDropping: true
+  PreventItemDurabilityDamage: false
+  PreventChestOpen: true
+  PreventFallDamage: false
+  PreventDeathDrops: true
+  KeepWeatherAtSunny: true
+  GiveItemsOnClear: true
+  GiveItemsOnRespawn: true
+  GiveItemsOnJoin: true
+  NoKitProtection: true
+  FancyDeath: true
+  ResetKillStreakOnLeave: true
+  ToSpawnOnJoin: true
+  DeathParticles: true
+```
+
+`ClearPotionEffectsOnJoin` whether to clear potion effects on arena join\
+`ClearInventoryOnJoin` whether to clear inventory on arena join\
+`ClearInventoryOnLeave` whether to clear inventory on arena leave\
+`ClearInventoryOnRespawn` whether to clear inventory on respawn in the arena\
+`ClearInventoryOnKit` whether to clear inventory on kit selection\
+`ClearKitOnCommandSpawn` whether to clear kit after teleported to spawn using /kp spawn or /spawn\
+`PreventBlockBreaking` to prevent block breaking in the arena, bypass permission kp.arena.blockbreaking\
+`PreventBlockPlacing` to prevent block placing in the arena, bypass permission kp.arena.blockplacing\
+`PreventHunger` whether to prevent hunger loss in the arena\
+`PreventItemDropping` whether to prevent item dropping in the arena, bypass permission kp.arena.itemdropping\
+`PreventItemDurabilityDamage` whether to prevent item durability damage, or make all items unbreakable\
+`PreventChestOpen` whether to prevent chests from opening in the arena\
+`PreventFallDamage` whether to prevent fall damage in the arena\
+
+
+# Spawn Section
+```
+Spawn:
+  Time: 5
+  Enabled: true
+```
