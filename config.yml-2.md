@@ -73,32 +73,32 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 # Descriptions
 
 ### `ClearPotionEffectsOnJoin`
-Description here
+Whether to clear potion effects on arena join.
 
 ---
 
 ### `ClearInventoryOnJoin`
-Description here
+Whether to clear inventory on arena join.
 
 ---
 
 ### `ClearInventoryOnLeave`
-Description here
+Whether to clear potion effects on arena leave.
 
 ---
 
 ### `ClearInventoryOnRespawn`
-Description here
+Whether to clear inventory on respawn in an arena.
 
 ---
 
 ### `ClearInventoryOnKit`
-Description here
+Whether to clear inventory upon kit selection.
 
 ---
 
 ### `ClearKitOnCommandSpawn`
-Description here
+Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](test.com) is enabled)
 
 ---
 
