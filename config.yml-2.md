@@ -72,6 +72,40 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 
 # Descriptions
 
+### `Title`
+The death title displayed when a player dies if [FancyDeath](#FancyDeath) is enabled.
+
+* **`Title`** - The main title message
+* **`Subtitle`** - The subtitle message
+* **`Time`** - The respawn cooldown amount of time (in seconds)
+* **`Message`** - The message displayed upon respawn
+
+##### File Snippet
+```
+  Title:
+    Title: '&c&lYOU DIED!'
+    Subtitle: '&7You will respawn in %seconds% seconds.'
+    Time: 5
+    Message: '%prefix% &7Respawning...'
+```
+
+---
+
+### `Sound`
+The sound played globally when a player dies.
+
+This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
+
+##### File Snippet
+```
+  Sound:
+    Sound: AMBIENCE_THUNDER
+    Pitch: 1
+    Enabled: false
+```
+
+---
+
 ### `Alias`
 This section manages command aliases.
 
