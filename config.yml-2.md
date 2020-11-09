@@ -72,6 +72,26 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 
 # Descriptions
 
+### `Alias`
+This section manages command aliases.
+
+* **`Spawn`** - whether to allow /spawn to redirect to /kp spawn
+* **`Kit`** - whether to allow /kit <kit name> to redirect to /kp kit <kit name>
+* **`Kits`** - whether to allow /kits to redirect to /kp kits
+* **`Stats`** - whether to allow /stats to redirect to /kp stats
+
+##### File Snippet
+```
+Commands:
+  Alias:
+    Spawn: false
+    Kit: false
+    Kits: false
+    Stats: false
+```
+
+---
+
 ### `ClearPotionEffectsOnJoin`
 Whether to clear potion effects on arena join.
 
