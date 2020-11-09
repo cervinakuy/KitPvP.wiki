@@ -98,89 +98,92 @@ Whether to clear inventory upon kit selection.
 ---
 
 ### `ClearKitOnCommandSpawn`
-Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](test.com) is enabled)
+Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](#Alias) is enabled)
 
 ---
 
 ### `PreventBlockBreaking`
-Description here
+Whether to prevent block breaking in an arena.\
+Bypass permission: kp.arena.blockbreaking
 
 ---
 
 ### `PreventBlockPlacing`
-Description here
+Whether to prevent block placing in an arena.\n
+Bypass permission: kp.arena.blockplacing
 
 ---
 
 ### `PreventItemDropping`
-Description here
+Whether to prevent item dropping in an arena.
+Bypass permission: kp.arena.itemdropping
 
 ---
 
 ### `PreventHunger`
-Description here
+Whether to prevent hunger loss in an arena.
 
 ---
 
 ### `PreventItemDurabilityDamage`
-Description here
+Whether to prevent item durability damage. If enabled, all items used in an arena will be made unbreakable.
 
 ---
 
 ### `PreventChestOpen`
-Description here
+Whether to prevent chests from opening in an arena.
 
 ---
 
 ### `PreventFallDamage`
-Description here
+Whether to prevent fall damage in an arena.
 
 ---
 
 ### `PreventDeathDrops`
-Description here
+Whether to prevent player items from being dropped upon a player's death in an arena.
 
 ---
 
 ### `KeepWeatherAtSunny`
-Description here
+Whether to keep the weather at sunny in an arena.
 
 ---
 
 ### `GiveItemsOnClear`
-Description here
+Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on /kp clear.
 
 ---
 
 ### `GiveItemsOnRespawn`
-Description here
+Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on respawn in an arena.
 
 ---
 
 ### `GiveItemsOnJoin`
-Description here
+Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on arena join.
 
 ---
 
 ### `NoKitProtection`
-Description here
+If enabled, players without kits cannot hurt any other players. Players with kits are also unable to hurt players without kits. This system can be disabled entirely by disabling this option, and this option is only applicable in an arena.
 
 ---
 
 ### `FancyDeath`
-Description here
+Whether to put a player in spectator mode and enable a respawn cooldown after death in an arena.
 
 ---
 
 ### `ResetKillStreakOnLeave`
-Description here
+Whether to reset a player's kill streak after leaving an arena or server.
 
 ---
 
 ### `ToSpawnOnJoin`
-Description here
+Whether to teleport a player to the arena spawn upon arena join.
 
 ---
 
 ### `DeathParticles`
-Description here
+Whether to spawn red particles at a player's death point in an arena.
