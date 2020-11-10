@@ -111,8 +111,8 @@ Message sent to a shooter when a player is hit with their arrow.
 A shooter must have the permission **kp.arrowmessage** in order for this message to display.
 
 * **`Message`** - message sent to the shooter
-  * `%player%` - name of the player
-  * `%health%` - health of the player
+  * `%player%` - name of the shot player
+  * `%health%` - health of the shot player
 * **`Enabled`** - whether to enable this feature
 
 ##### File Snippet
