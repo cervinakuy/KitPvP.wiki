@@ -306,17 +306,17 @@ Commands:
 
 ---
 
-### `Arena` → `ClearPotionEffectsOnJoin`
+### `ClearPotionEffectsOnJoin`
 Whether to clear potion effects on arena join.
 
 ---
 
-### `Arena` → `ClearInventoryOnJoin`
+### `ClearInventoryOnJoin`
 Whether to clear inventory on arena join.
 
 ---
 
-### `Arena` → `ClearInventoryOnLeave`
+### `ClearInventoryOnLeave`
 Whether to clear potion effects on arena leave.
 
 ---
@@ -326,98 +326,98 @@ Whether to clear inventory on respawn in an arena.
 
 ---
 
-### `Arena` → `ClearInventoryOnKit`
+### `ClearInventoryOnKit`
 Whether to clear inventory upon kit selection.
 
 ---
 
-### `Arena` → `ClearKitOnCommandSpawn`
+### `ClearKitOnCommandSpawn`
 Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](#Alias) is enabled)
 
 ---
 
-### `Arena` → `PreventBlockBreaking`
+### `PreventBlockBreaking`
 Whether to prevent block breaking in an arena.\
 Bypass permission: kp.arena.blockbreaking
 
 ---
 
-### `Arena` → `PreventBlockPlacing`
+### `PreventBlockPlacing`
 Whether to prevent block placing in an arena.\n
 Bypass permission: kp.arena.blockplacing
 
 ---
 
-### `Arena` → `PreventItemDropping`
+### `PreventItemDropping`
 Whether to prevent item dropping in an arena.
 Bypass permission: kp.arena.itemdropping
 
 ---
 
-### `Arena` → `PreventHunger`
+### `PreventHunger`
 Whether to prevent hunger loss in an arena.
 
 ---
 
-### `Arena` → `PreventItemDurabilityDamage`
+### `PreventItemDurabilityDamage`
 Whether to prevent item durability damage. If enabled, all items used in an arena will be made unbreakable.
 
 ---
 
-### `Arena` → `PreventChestOpen`
+### `PreventChestOpen`
 Whether to prevent chests from opening in an arena.
 
 ---
 
-### `Arena` → `PreventFallDamage`
+### `PreventFallDamage`
 Whether to prevent fall damage in an arena.
 
 ---
 
-### `Arena` → `PreventDeathDrops`
+### `PreventDeathDrops`
 Whether to prevent player items from being dropped upon a player's death in an arena.
 
 ---
 
-### `Arena` → `KeepWeatherAtSunny`
+### `KeepWeatherAtSunny`
 Whether to keep the weather at sunny in an arena.
 
 ---
 
-### `Arena` → `GiveItemsOnClear`
+### `GiveItemsOnClear`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on /kp clear.
 
 ---
 
-### `Arena` → `GiveItemsOnRespawn`
+### `GiveItemsOnRespawn`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on respawn in an arena.
 
 ---
 
-### `Arena` → `GiveItemsOnJoin`
+### `GiveItemsOnJoin`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on arena join.
 
 ---
 
-### `Arena` → `NoKitProtection`
+### `NoKitProtection`
 If enabled, players without kits cannot hurt any other players. Players with kits are also unable to hurt players without kits. This system can be disabled entirely by disabling this option, and this option is only applicable in an arena.
 
 ---
 
-### `Arena` → `FancyDeath`
+### `FancyDeath`
 Whether to put a player in spectator mode and enable a respawn cooldown after death in an arena.
 
 ---
 
-### `Arena` → `ResetKillStreakOnLeave`
+### `ResetKillStreakOnLeave`
 Whether to reset a player's kill streak after leaving an arena or server.
 
 ---
 
-### `Arena` → `ToSpawnOnJoin`
+### `ToSpawnOnJoin`
 Whether to teleport a player to the arena spawn upon arena join.
 
 ---
 
-### `Arena` → `DeathParticles`
+### `DeathParticles`
 Whether to spawn red particles at a player's death point in an arena.
