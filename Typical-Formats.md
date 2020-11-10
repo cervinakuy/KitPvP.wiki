@@ -14,3 +14,25 @@ Sound:
   Pitch: 1
   Enabled: true
 ```
+
+---
+
+### `Commands`
+A typical command section format in KitPvP configuration files.
+
+All commands used in configuration files support PlaceholderAPI placeholders (assuming PlaceholderAPI and its respective expansions are installed). 
+
+To disable commands in a given section, simply set the commands to an empty list:
+```
+Commands: []
+```
+
+COMPLETE THIS S E C T I On
+
+##### Example
+```
+Commands:
+- 'console: say Hello, this command is run from the console!'
+- 'console: eco give %player%'
+- 'player: spawn'
+```
