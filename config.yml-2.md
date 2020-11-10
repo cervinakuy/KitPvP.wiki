@@ -28,7 +28,7 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 * [`Messages`](#Messages)
 
 ### Respawn Settings
-* [`Commands`](#RespawnCommands)
+* [`Commands`](#respawn---commands)
 
 ### PlayerTracker Settings
 * [`PlayerTracker`](#PlayerTracker)
@@ -218,7 +218,7 @@ Death messages sent in chat upon death.
 
 ---
 
-### `Commands`
+### `Respawn` → `Commands`
 Commands run upon respawn in an arena.
 
 This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
