@@ -72,13 +72,51 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 
 # Descriptions
 
+### `Chat`
+Manages how the chat appears in arena worlds.
+
+* **`Format`** - the chat format which supports PlaceholderAPI placeholders
+  * `%level%` - the current level number of the player
+  * `%player%` - the username of the player
+  * `%message%` - the chat message
+* **`Enabled`** - whether to enable the chat format at all
+
+##### File Snippet
+```
+Chat:
+  Format: '%level% &e%player% &f%message%'
+  Enabled: true
+```
+
+---
+
+### `SoupReward`
+Rewards a player with a configurable amount of soups after killing another player.
+
+* **`NoSpace`** - message sent to a player if there is not enough space in their inventory to add a new soup
+  * `%amount%` - amount of soups
+* **`Amount`** - amount of soups given upon killing another player
+* **`Delay`** - amount of time to delay giving the soups after a kill (in seconds)
+* **`Enabled`** - whether to enable rewarding of soups at all
+
+##### File Snippet
+```
+  SoupReward:
+    NoSpace: '%prefix% &c%amount% soups could not be added to your full inventory.'
+    Amount: 1
+    Delay: 0
+    Enabled: true
+```
+
+---
+
 ### `Title`
 The death title displayed when a player dies if [FancyDeath](#FancyDeath) is enabled.
 
-* **`Title`** - The main title message
-* **`Subtitle`** - The subtitle message
-* **`Time`** - The respawn cooldown amount of time (in seconds)
-* **`Message`** - The message displayed upon respawn
+* **`Title`** - main title message
+* **`Subtitle`** - subtitle message
+* **`Time`** - respawn cooldown amount of time (in seconds)
+* **`Message`** - message displayed upon respawn
 
 ##### File Snippet
 ```
@@ -102,6 +140,95 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
     Sound: AMBIENCE_THUNDER
     Pitch: 1
     Enabled: false
+```
+
+---
+
+### `Messages`
+Death messages sent in chat upon death.
+
+* **`Enabled** - whether death messages are sent in chat at all
+
+##### File Snippet
+```
+  Messages:
+    Player: '%prefix% &b%victim% &7was killed by &b%killer% &7(&c%killer_health%&7).'
+    Shot: '%prefix% &b%victim% &7was shot by &b%killer% &7(&c%killer_health%&7).'
+    Fall: '%prefix% &b%victim% &7fell to their doom.'
+    Void: '%prefix% &b%victim% &7died from the void.'
+    Fire: '%prefix% &b%victim% &7died from fire.'
+    Explosion: '%prefix% &b%victim% &7blew up.'
+    Suicide: '%prefix% &b%victim% &7killed themselves.'
+    Unknown: '%prefix% &b%victim% &7died.'
+    Enabled: true
+```
+
+---
+
+### `Commands`
+Commands run upon respawn in an arena.
+
+This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
+
+---
+
+### `PlayerTracker`
+This section manages all Player Tracker (compass) options.
+
+* **`Name`** - name of the Player Tracker item
+* **`Message`** - message displayed and constantly updated to the nearest player
+  * `%nearestplayer%` - name of the nearest player
+  * `%distance%` - distance (in blocks) of the nearest player
+* **`NoneOnline`** - message displayed if there are no players with kits in the arena
+* **`TrackBelowY`** - bound to only track players below this specific y-coordinate (useful for servers with high spawns)
+
+##### File Snippet
+```
+  Name: '&aPlayer Tracker'
+  Message: '&b&lTarget: &3%nearestplayer% &b&lDistance: &3%distance%'
+  NoneOnline: '&cNo Players Online'
+  TrackBelowY: 128
+```
+
+---
+
+### `Soups`
+This section manages soups within arenas.
+
+* **`Name`** - name of the soup item. If a mushroom stew item does not have this name it will be treated like a normal mushroom stew item
+* **`RegenAmount`** - amount of health given upon soup use. 1 = half a heart
+* **`RemoveAfterUse`** - whether to make a soup disappear after use. If set to false, an empty bowl will be placed in place of the soup
+* **`Lore`** - lore of a soup
+* **`Sound`** - sound played after using a soup
+* **`Pitch`** - pitch of the sound played after using a soup
+* **`Enabled`** - whether to enable soups at all
+
+##### File Snippet
+```
+Soups:
+  Name: '&aRegenerative Soups &7(Right Click)'
+  RegenAmount: 6
+  RemoveAfterUse: true
+  Lore:
+  - '&7Use this item to regain health.'
+  Sound: EAT
+  Pitch: 1
+  Enabled: true
+```
+
+---
+
+### `TNT`
+This section manages KitPvP's custom TNT.
+
+* **`Name`** - name of the TNT item. If a TNT item does not have this name it will be treated like a normal block of TNT
+* **`Enabled`** - whether to enable custom TNT at all 
+
+##### File Snippet
+```
+TNT:
+  Name: '&aThrowable TNT &7(Right Click)'
+  Enabled: true
 ```
 
 ---
