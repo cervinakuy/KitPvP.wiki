@@ -90,7 +90,7 @@ Chat:
 
 ---
 
-### `Combat` → `HitSound`
+### `HitSound`
 Sound played when a player hits another player.
 
 This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
@@ -105,7 +105,7 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 
 ---
 
-### `Combat` → `ArrowHit`
+### `ArrowHit`
 Message sent to a shooter when a player is hit with their arrow.
 
 A shooter must have the permission **kp.arrowmessage** in order for this message to display.
@@ -124,7 +124,7 @@ A shooter must have the permission **kp.arrowmessage** in order for this message
 
 ---
 
-### `Combat` → `ArrowReturn`
+### `ArrowReturn`
 Gives a shooter an arrow for each successful shot.
 
 A shooter must have the permission **kp.arrowreturn** in order to receive an arrow.
@@ -143,7 +143,7 @@ A shooter must have the permission **kp.arrowreturn** in order to receive an arr
 
 ---
 
-### `Kill` → `SoupReward`
+### `SoupReward`
 Rewards a player with a configurable amount of soups after killing another player.
 
 * **`NoSpace`** - message sent to a player if there is not enough space in their inventory to add a new soup
@@ -163,7 +163,7 @@ Rewards a player with a configurable amount of soups after killing another playe
 
 ---
 
-### `Death` → `Title`
+### `Title`
 The death title displayed when a player dies if [FancyDeath](#FancyDeath) is enabled.
 
 * **`Title`** - main title message
@@ -182,7 +182,7 @@ The death title displayed when a player dies if [FancyDeath](#FancyDeath) is ena
 
 ---
 
-### `Death` → `Sound`
+### `Sound`
 The sound played globally when a player dies.
 
 This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
@@ -197,7 +197,7 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 
 ---
 
-### `Death` → `Messages`
+### `Messages`
 Death messages sent in chat upon death.
 
 * **`Enabled** - whether death messages are sent in chat at all
