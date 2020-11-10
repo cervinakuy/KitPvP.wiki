@@ -90,6 +90,59 @@ Chat:
 
 ---
 
+### `HitSound`
+Sound played when a player hits another player.
+
+This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
+
+##### File Snippet
+```
+  HitSound:
+    Sound: BLAZE_HIT
+    Pitch: 1
+    Enabled: true
+```
+
+---
+
+### `ArrowHit`
+Message sent to a shooter when a player is hit with their arrow.
+
+A shooter must have the permission **kp.arrowmessage** in order for this message to display.
+
+* **`Message`** - message sent to the shooter
+  * `%player%` - name of the player
+  * `%health%` - health of the player
+* **`Enabled`** - whether to enable this feature
+
+##### File Snippet
+```
+  ArrowHit:
+    Message: '%prefix% &b%player% &7is on &c%health%&7.'
+    Enabled: true
+```
+
+---
+
+### `ArrowReturn`
+Gives a shooter an arrow for each successful shot.
+
+A shooter must have the permission **kp.arrowreturn** in order to receive an arrow.
+
+* **`ItemName`** - name of the item given to the player upon their successful shot
+* **`NoSpace`** - message sent to a player if there is not enough space in their inventory to add an arrow
+* **`Enabled`** - whether to enable this feature
+
+##### File Snippet
+```
+  ArrowReturn:
+    ItemName: '&eReturnable Arrow'
+    NoSpace: '%prefix% &cYou must have at least one slot open in your inventory for you to receive your arrow for your successful shot.'
+    Enabled: true
+```
+
+---
+
 ### `SoupReward`
 Rewards a player with a configurable amount of soups after killing another player.
 
