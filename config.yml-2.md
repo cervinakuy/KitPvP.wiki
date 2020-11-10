@@ -28,7 +28,7 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 * [`Messages`](#Messages)
 
 ### Respawn Settings
-* [`Commands`](#respawn---commands)
+* [`Commands`](#respawn--commands)
 
 ### PlayerTracker Settings
 * [`PlayerTracker`](#PlayerTracker)
