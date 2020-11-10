@@ -309,10 +309,18 @@ Commands:
 ### `ClearPotionEffectsOnJoin`
 Whether to clear potion effects on arena join.
 
+```
+  ClearPotionEffectsOnJoin: true
+```
+
 ---
 
 ### `ClearInventoryOnJoin`
 Whether to clear inventory on arena join.
+
+```
+  ClearInventoryOnJoin: true
+```
 
 ---
 
@@ -321,7 +329,7 @@ Whether to clear potion effects on arena leave.
 
 ---
 
-### `Arena` → `ClearInventoryOnRespawn`
+### `ClearInventoryOnRespawn`
 Whether to clear inventory on respawn in an arena.
 
 ---
