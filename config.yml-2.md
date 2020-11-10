@@ -129,7 +129,7 @@ Gives a shooter an arrow for each successful shot.
 
 A shooter must have the permission **kp.arrowreturn** in order to receive an arrow.
 
-* **`ItemName`** - name of the item given to the player upon their successful shot
+* **`ItemName`** - name of the arrow given to the player upon their successful shot
 * **`NoSpace`** - message sent to a player if there is not enough space in their inventory to add an arrow
 * **`Enabled`** - whether to enable this feature
 
