@@ -79,7 +79,7 @@ Manages how the chat appears in arena worlds.
   * `%level%` - the current level number of the player
   * `%player%` - the username of the player
   * `%message%` - the chat message
-* **`Enabled`** - whether to enable the chat format at all
+* **`Enabled`** - whether to enable this feature
 
 ##### File Snippet
 ```
@@ -150,7 +150,7 @@ Rewards a player with a configurable amount of soups after killing another playe
   * `%amount%` - amount of soups
 * **`Amount`** - amount of soups given upon killing another player
 * **`Delay`** - amount of time to delay giving the soups after a kill (in seconds)
-* **`Enabled`** - whether to enable rewarding of soups at all
+* **`Enabled`** - whether to enable this feature
 
 ##### File Snippet
 ```
