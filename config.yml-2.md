@@ -90,7 +90,7 @@ Chat:
 
 ---
 
-### `HitSound`
+### `Combat` → `HitSound`
 Sound played when a player hits another player.
 
 This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
@@ -105,7 +105,7 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 
 ---
 
-### `ArrowHit`
+### `Combat` → `ArrowHit`
 Message sent to a shooter when a player is hit with their arrow.
 
 A shooter must have the permission **kp.arrowmessage** in order for this message to display.
@@ -124,7 +124,7 @@ A shooter must have the permission **kp.arrowmessage** in order for this message
 
 ---
 
-### `ArrowReturn`
+### `Combat` → `ArrowReturn`
 Gives a shooter an arrow for each successful shot.
 
 A shooter must have the permission **kp.arrowreturn** in order to receive an arrow.
@@ -143,7 +143,7 @@ A shooter must have the permission **kp.arrowreturn** in order to receive an arr
 
 ---
 
-### `SoupReward`
+### `Kill` → `SoupReward`
 Rewards a player with a configurable amount of soups after killing another player.
 
 * **`NoSpace`** - message sent to a player if there is not enough space in their inventory to add a new soup
@@ -163,7 +163,7 @@ Rewards a player with a configurable amount of soups after killing another playe
 
 ---
 
-### `Title`
+### `Death` → `Title`
 The death title displayed when a player dies if [FancyDeath](#FancyDeath) is enabled.
 
 * **`Title`** - main title message
@@ -182,7 +182,7 @@ The death title displayed when a player dies if [FancyDeath](#FancyDeath) is ena
 
 ---
 
-### `Sound`
+### `Death` → `Sound`
 The sound played globally when a player dies.
 
 This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
@@ -197,7 +197,7 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 
 ---
 
-### `Messages`
+### `Death` → `Messages`
 Death messages sent in chat upon death.
 
 * **`Enabled** - whether death messages are sent in chat at all
@@ -286,7 +286,7 @@ TNT:
 
 ---
 
-### `Alias`
+### `Commands` → `Alias`
 This section manages command aliases.
 
 * **`Spawn`** - whether to allow /spawn to redirect to /kp spawn
@@ -306,118 +306,118 @@ Commands:
 
 ---
 
-### `ClearPotionEffectsOnJoin`
+### `Arena` → `ClearPotionEffectsOnJoin`
 Whether to clear potion effects on arena join.
 
 ---
 
-### `ClearInventoryOnJoin`
+### `Arena` → `ClearInventoryOnJoin`
 Whether to clear inventory on arena join.
 
 ---
 
-### `ClearInventoryOnLeave`
+### `Arena` → `ClearInventoryOnLeave`
 Whether to clear potion effects on arena leave.
 
 ---
 
-### `ClearInventoryOnRespawn`
+### `Arena` → `ClearInventoryOnRespawn`
 Whether to clear inventory on respawn in an arena.
 
 ---
 
-### `ClearInventoryOnKit`
+### `Arena` → `ClearInventoryOnKit`
 Whether to clear inventory upon kit selection.
 
 ---
 
-### `ClearKitOnCommandSpawn`
+### `Arena` → `ClearKitOnCommandSpawn`
 Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](#Alias) is enabled)
 
 ---
 
-### `PreventBlockBreaking`
+### `Arena` → `PreventBlockBreaking`
 Whether to prevent block breaking in an arena.\
 Bypass permission: kp.arena.blockbreaking
 
 ---
 
-### `PreventBlockPlacing`
+### `Arena` → `PreventBlockPlacing`
 Whether to prevent block placing in an arena.\n
 Bypass permission: kp.arena.blockplacing
 
 ---
 
-### `PreventItemDropping`
+### `Arena` → `PreventItemDropping`
 Whether to prevent item dropping in an arena.
 Bypass permission: kp.arena.itemdropping
 
 ---
 
-### `PreventHunger`
+### `Arena` → `PreventHunger`
 Whether to prevent hunger loss in an arena.
 
 ---
 
-### `PreventItemDurabilityDamage`
+### `Arena` → `PreventItemDurabilityDamage`
 Whether to prevent item durability damage. If enabled, all items used in an arena will be made unbreakable.
 
 ---
 
-### `PreventChestOpen`
+### `Arena` → `PreventChestOpen`
 Whether to prevent chests from opening in an arena.
 
 ---
 
-### `PreventFallDamage`
+### `Arena` → `PreventFallDamage`
 Whether to prevent fall damage in an arena.
 
 ---
 
-### `PreventDeathDrops`
+### `Arena` → `PreventDeathDrops`
 Whether to prevent player items from being dropped upon a player's death in an arena.
 
 ---
 
-### `KeepWeatherAtSunny`
+### `Arena` → `KeepWeatherAtSunny`
 Whether to keep the weather at sunny in an arena.
 
 ---
 
-### `GiveItemsOnClear`
+### `Arena` → `GiveItemsOnClear`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on /kp clear.
 
 ---
 
-### `GiveItemsOnRespawn`
+### `Arena` → `GiveItemsOnRespawn`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on respawn in an arena.
 
 ---
 
-### `GiveItemsOnJoin`
+### `Arena` → `GiveItemsOnJoin`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on arena join.
 
 ---
 
-### `NoKitProtection`
+### `Arena` → `NoKitProtection`
 If enabled, players without kits cannot hurt any other players. Players with kits are also unable to hurt players without kits. This system can be disabled entirely by disabling this option, and this option is only applicable in an arena.
 
 ---
 
-### `FancyDeath`
+### `Arena` → `FancyDeath`
 Whether to put a player in spectator mode and enable a respawn cooldown after death in an arena.
 
 ---
 
-### `ResetKillStreakOnLeave`
+### `Arena` → `ResetKillStreakOnLeave`
 Whether to reset a player's kill streak after leaving an arena or server.
 
 ---
 
-### `ToSpawnOnJoin`
+### `Arena` → `ToSpawnOnJoin`
 Whether to teleport a player to the arena spawn upon arena join.
 
 ---
 
-### `DeathParticles`
+### `Arena` → `DeathParticles`
 Whether to spawn red particles at a player's death point in an arena.
