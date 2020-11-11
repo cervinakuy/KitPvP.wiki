@@ -7,70 +7,128 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 # Index
 
 ### Items Settings
-* [`Items`](#Items)
+* [`Items`](#items)
 
 ### Chat Settings
-* [`Chat`](#Chat)
+* [`Chat`](#chat)
 
 ### Combat Settings
-* [`HitSound`](#HitSound)
-* [`ArrowHit`](#ArrowHit)
-* [`ArrowReturn`](#ArrowReturn)
+* [`HitSound`](#combat--hitsound)
+* [`ArrowHit`](#combat--arrowhit)
+* [`ArrowReturn`](#combat--arrowreturn)
 
 ### Kill Settings
-* [`SoupReward`](#SoupReward)
+* [`SoupReward`](#kill--soupreward)
 * [`Commands`](#kill--commands)
 
 ### Death Settings
-* [`Title`](#Title)
-* [`Sound`](#Sound)
-* [`Commands`](#DeathCommands)
-* [`Messages`](#Messages)
+* [`Title`](#death--title)
+* [`Sound`](#death--sound)
+* [`Commands`](#death--commands)
+* [`Messages`](#death--messages)
 
 ### Respawn Settings
 * [`Commands`](#respawn--commands)
 
 ### PlayerTracker Settings
-* [`PlayerTracker`](#PlayerTracker)
+* [`PlayerTracker`](#playertracker)
 
 ### Soups Settings
-* [`Soups`](#Soups)
+* [`Soups`](#soups)
 
 ### TNT Settings
-* [`TNT`](#TNT)
+* [`TNT`](#tnt)
 
 ### Commands Settings
-* [`Alias`](#Alias)
+* [`Alias`](#commands--alias)
 
 ### Storage Settings
 * [`Storage`](#Storage)
 
 ### Arena Settings
-* [`ClearPotionEffectsOnJoin`](#ClearPotionEffectsOnJoin)
-* [`ClearInventoryOnJoin`](#ClearInventoryOnJoin)
-* [`ClearInventoryOnLeave`](#ClearInventoryOnLeave)
-* [`ClearInventoryOnRespawn`](#ClearInventoryOnRespawn)
-* [`ClearInventoryOnKit`](#ClearInventoryOnKit)
-* [`ClearKitOnCommandSpawn`](#ClearKitOnCommandSpawn)
-* [`PreventBlockBreaking`](#PreventBlockBreaking)
-* [`PreventBlockPlacing`](#PreventBlockPlacing)
-* [`PreventItemDropping`](#PreventItemDropping)
-* [`PreventHunger`](#PreventHunger)
-* [`PreventItemDurabilityDamage`](#PreventItemDurabilityDamage)
-* [`PreventChestOpen`](#PreventChestOpen)
-* [`PreventFallDamage`](#PreventFallDamage)
-* [`PreventDeathDrops`](#PreventDeathDrops)
-* [`KeepWeatherAtSunny`](#KeepWeatherAtSunny)
-* [`GiveItemsOnClear`](#GiveItemsOnClear)
-* [`GiveItemsOnRespawn`](#GiveItemsOnRespawn)
-* [`GiveItemsOnJoin`](#GiveItemsOnJoin)
-* [`NoKitProtection`](#NoKitProtection)
-* [`FancyDeath`](#FancyDeath)
-* [`ResetKillStreakOnLeave`](#ResetKillStreakOnLeave)
-* [`ToSpawnOnJoin`](#ToSpawnOnJoin)
-* [`DeathParticles`](#DeathParticles)
+* [`ClearPotionEffectsOnJoin`](#arena--clearpotioneffectsonjoin)
+* [`ClearInventoryOnJoin`](#arena--clearinventoryonjoin)
+* [`ClearInventoryOnLeave`](#arena--clearinventoryonleave)
+* [`ClearInventoryOnRespawn`](#arena--clearinventoryonrespawn)
+* [`ClearInventoryOnKit`](#arena--clearinventoryonKit)
+* [`ClearKitOnCommandSpawn`](#arena--clearkitoncommandspawn)
+* [`PreventBlockBreaking`](#arena--preventblockbreaking)
+* [`PreventBlockPlacing`](#arena--preventblockplacing)
+* [`PreventItemDropping`](#arena--preventitemdropping)
+* [`PreventHunger`](#arena--preventhunger)
+* [`PreventItemDurabilityDamage`](#arena--preventitemdurabilitydamage)
+* [`PreventChestOpen`](#arena--preventchestopen)
+* [`PreventFallDamage`](#arena--preventfalldamage)
+* [`PreventDeathDrops`](#arena--preventdeathdrops)
+* [`KeepWeatherAtSunny`](#arena--keepweatheratsunny)
+* [`GiveItemsOnClear`](#arena--giveitemsonclear)
+* [`GiveItemsOnRespawn`](#arena--GiveItemsOnRespawn)
+* [`GiveItemsOnJoin`](#arena--GiveItemsOnJoin)
+* [`NoKitProtection`](#arena--NoKitProtection)
+* [`FancyDeath`](#arena--FancyDeath)
+* [`ResetKillStreakOnLeave`](#arena--ResetKillStreakOnLeave)
+* [`ToSpawnOnJoin`](#arena--ToSpawnOnJoin)
+* [`DeathParticles`](#arena--DeathParticles)
 
 # Descriptions
+
+### `Items`
+Items given upon joining an arena, clearing a kit, or respawning.
+
+Besides the two default items, custom arena items can also be added. A sample custom arena item is included at the end of this section.
+
+* **`Kits`** - section relating to the kit item
+  * **`Enabled`** - whether to give this item at all
+  * **`Name`** - name of the kit item
+  * **`Material`** - the type of material used for the kit item
+  * **`Slot`** - inventory item slot where the kit item is given (0 is the first slot, 1 is the second slot, and so on)
+  * **`Menu`** - whether to open the built-in KitPvP kit menu
+  * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to open a menu from an external menu plugin
+* **`Leave`** - section relating to the leave item
+ * **`Enabled`** - whether to give this item at all
+ * **`Name`** - name of the leave item
+ * **`Material`** - the type of material used for the leave item
+ * **`Slot`** - inventory item slot where the leave item is given (0 is the first slot, 1 is the second slot, and so on)
+ * **`BungeeCord`** - allows the leave item to send a player to a specific BungeeCord server
+   * **`Server`** - the exact (including case) server name to send the player to
+   * **`Enabled`** - whether to enable sending the player to a BungeeCord server (if not using BungeeCord, disable this)
+ * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to send teleport/send a player to a different world if not using BungeeCord
+
+##### Example custom arena item
+```
+Items:
+  Shop:
+    Enabled: true # whether the item is enabled
+    Name: '&aShop (&7Right Click)' # name of the item
+    Item: EMERALD # material of the item
+    Slot: 4 # slot of the item, the 1st slot of a player's inventory is 0
+    Commands:
+    - 'player: shop' # these are commands, this particular command runs /shop from the player
+    - 'console: say %player% used the shop item' # this command runs /say from the console
+```
+
+##### File Snippet
+```
+Items:
+  Kits:
+    Enabled: true
+    Name: '&aKit Selector &7(Right Click)'
+    Material: CHEST
+    Slot: 0
+    Menu: true
+    Commands: []
+  Leave:
+    Enabled: true
+    Name: '&aReturn to Hub &7(Right Click)'
+    Material: WATCH
+    Slot: 8
+    BungeeCord:
+      Server: Hub
+      Enabled: true
+    Commands: []
+```
+
+---
 
 ### `Chat`
 Manages how the chat appears in arena worlds.
@@ -201,6 +259,13 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
     Pitch: 1
     Enabled: false
 ```
+
+---
+
+### `Death` → `Commands`
+Commands run upon death in an arena.
+
+This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
 
 ---
 
