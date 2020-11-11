@@ -337,105 +337,210 @@ Whether to clear inventory on arena join.
 ### `Arena` → `ClearInventoryOnLeave`
 Whether to clear potion effects on arena leave.
 
+##### File Snippet
+```
+  ClearInventoryOnLeave: false
+```
+
 ---
 
 ### `Arena` → `ClearInventoryOnRespawn`
 Whether to clear inventory on respawn in an arena.
+
+##### File Snippet
+```
+  ClearInventoryOnRespawn: true
+```
 
 ---
 
 ### `Arena` → `ClearInventoryOnKit`
 Whether to clear inventory upon kit selection.
 
+##### File Snippet
+```
+  ClearInventoryOnKit: true
+```
+
 ---
 
 ### `Arena` → `ClearKitOnCommandSpawn`
 Whether to clear kit after teleported to spawn using /kp spawn or /spawn (only /spawn if the [Alias](#Alias) is enabled)
 
+##### File Snippet
+```
+  ClearKitOnCommandSpawn: true
+```
+
 ---
 
 ### `Arena` → `PreventBlockBreaking`
 Whether to prevent block breaking in an arena.\
-Bypass permission: kp.arena.blockbreaking
+Bypass permission: **kp.arena.blockbreaking**
+
+##### File Snippet
+```
+  PreventBlockBreaking: true
+```
 
 ---
 
 ### `Arena` → `PreventBlockPlacing`
 Whether to prevent block placing in an arena.\n
-Bypass permission: kp.arena.blockplacing
+Bypass permission: **kp.arena.blockplacing**
+
+##### File Snippet
+```
+  PreventBlockPlacing: true
+```
 
 ---
 
 ### `Arena` → `PreventItemDropping`
 Whether to prevent item dropping in an arena.
-Bypass permission: kp.arena.itemdropping
+Bypass permission: **kp.arena.itemdropping**
+
+##### File Snippet
+```
+  PreventItemDropping: true
+```
 
 ---
 
 ### `Arena` → `PreventHunger`
 Whether to prevent hunger loss in an arena.
 
+##### File Snippet
+```
+  PreventHunger: true
+```
+
 ---
 
 ### `Arena` → `PreventItemDurabilityDamage`
 Whether to prevent item durability damage. If enabled, all items used in an arena will be made unbreakable.
+
+##### File Snippet
+```
+  PreventItemDurabilityDamage: false
+```
 
 ---
 
 ### `Arena` → `PreventChestOpen`
 Whether to prevent chests from opening in an arena.
 
+##### File Snippet
+```
+  PreventChestOpen: true
+```
+
 ---
 
 ### `Arena` → `PreventFallDamage`
 Whether to prevent fall damage in an arena.
+
+##### File Snippet
+```
+  PreventFallDamage: false
+```
 
 ---
 
 ### `Arena` → `PreventDeathDrops`
 Whether to prevent player items from being dropped upon a player's death in an arena.
 
+##### File Snippet
+```
+  PreventDeathDrops: true
+```
+
 ---
 
 ### `Arena` → `KeepWeatherAtSunny`
 Whether to keep the weather at sunny in an arena.
+
+##### File Snippet
+```
+  KeepWeatherAtSunny: true
+```
 
 ---
 
 ### `Arena` → `GiveItemsOnClear`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on /kp clear.
 
+##### File Snippet
+```
+  GiveItemsOnClear: true
+```
+
 ---
 
 ### `Arena` → `GiveItemsOnRespawn`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on respawn in an arena.
+
+##### File Snippet
+```
+  GiveItemsOnRespawn: true
+```
 
 ---
 
 ### `Arena` → `GiveItemsOnJoin`
 Whether to give items (from the [Items](#Items) section, ex: kit item, leave item) on arena join.
 
+##### File Snippet
+```
+  GiveItemsOnJoin: true
+```
+
 ---
 
 ### `Arena` → `NoKitProtection`
 If enabled, players without kits cannot hurt any other players. Players with kits are also unable to hurt players without kits. This system can be disabled entirely by disabling this option, and this option is only applicable in an arena.
+
+##### File Snippet
+```
+  NoKitProtection: true
+```
 
 ---
 
 ### `Arena` → `FancyDeath`
 Whether to put a player in spectator mode and enable a respawn cooldown after death in an arena.
 
+##### File Snippet
+```
+  FancyDeath: true
+```
+
 ---
 
 ### `Arena` → `ResetKillStreakOnLeave`
 Whether to reset a player's kill streak after leaving an arena or server.
+
+##### File Snippet
+```
+  ResetKillStreakOnLeave: true
+```
 
 ---
 
 ### `Arena` → `ToSpawnOnJoin`
 Whether to teleport a player to the arena spawn upon arena join.
 
+##### File Snippet
+```
+  ToSpawnOnJoin: true
+```
+
 ---
 
 ### `Arena` → `DeathParticles`
 Whether to spawn red particles at a player's death point in an arena.
+
+##### File Snippet
+```
+  DeathParticles: true
+```
