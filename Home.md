@@ -27,4 +27,4 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [Sound list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
 * [Material list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 * [Potion Effect list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
-* [Enchantment list)(https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
+* [Enchantment list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
