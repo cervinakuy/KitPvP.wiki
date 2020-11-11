@@ -1,5 +1,3 @@
-# **UNDER CONSTRUCTION**
-
 The main configuration for KitPvP managing many different aspects of how the plugin operates. Please be sure to read this page as thoroughly as possible before reaching out to anyone for assistance. The following sections are displayed in order of appearance.
 
 A copy of the default config.yml can be found [here](https://github.com/cervinakuy/KitPvP/blob/master/src/main/resources/config.yml).
