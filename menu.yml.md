@@ -1,4 +1,4 @@
-KitPvP by default has a built-in menu feature to easily access and select kits.
+The default built-in menu feature to easily access and select kits.
 
 # Index
 
