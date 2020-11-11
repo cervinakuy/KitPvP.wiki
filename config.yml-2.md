@@ -19,7 +19,7 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 
 ### Kill Settings
 * [`SoupReward`](#SoupReward)
-* [`Commands`](#KillCommands)
+* [`Commands`](#kill--commands)
 
 ### Death Settings
 * [`Title`](#Title)
@@ -160,6 +160,13 @@ Rewards a player with a configurable amount of soups after killing another playe
     Delay: 0
     Enabled: true
 ```
+
+---
+
+### `Kill` → `Commands`
+Commands run upon kill in an arena.
+
+This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
 
 ---
 
