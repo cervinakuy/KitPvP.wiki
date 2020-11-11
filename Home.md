@@ -5,7 +5,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
 * [Creating an ability](https://github.com/cervinakuy/KitPvP/wiki/Creating-an-ability)
 
-### Files
+### File Documentation
 * [killstreaks.yml](https://github.com/cervinakuy/KitPvP/wiki/killstreaks.yml)
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 * [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
