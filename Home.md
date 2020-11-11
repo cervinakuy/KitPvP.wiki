@@ -24,7 +24,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/blob/master/.github/CONTRIBUTING.md)
 
 ### Useful Links
-* [1.8 sounds](http://pastebin.com/d2jdWHdb)
-* [1.9+ sounds](http://pastebin.com/dvg2iV8L)
-* [Potion Effect names](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
-* [Permissions list](https://github.com/cervinakuy/KitPvP/wiki/Permissions-list)
+* [Sound list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+* [Material list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+* [Potion Effect list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
+* [Enchantment list)(https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
