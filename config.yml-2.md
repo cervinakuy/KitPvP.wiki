@@ -384,12 +384,13 @@ Manages how KitPvP stores its information and data.
 * **`Type`** - type of storage, available options:
   * `MySQL` - uses MySQL database storage
   * `YAML` - uses flatfile and local storage
-* **`Host`** - MySQL host address
-* **`Database`** - name of the database
-* **`Table`** - table to place data
-* **`Port`** - MySQL port
-* **`Username`** - MySQL user name
-* **`Password`** - MySQL user password
+* **`MySQL`** - section only relevant if `Type` above is set to `MySQL`
+  * **`Host`** - MySQL host address
+  * **`Database`** - name of the database
+  * **`Table`** - table to place data
+  * **`Port`** - MySQL port
+  * **`Username`** - MySQL user name
+  * **`Password`** - MySQL user password
 
 ##### File Snippet
 ```
