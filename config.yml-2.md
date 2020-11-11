@@ -137,6 +137,9 @@ Manages how the chat appears in arena worlds.
   * `%message%` - the chat message
 * **`Enabled`** - whether to enable this feature
 
+##### Displaying rank prefixes
+Install PlaceholderAPI and Vault, then run `/papi ecloud download Vault`. Afterwards, simply add `%vault_prefix%` anywhere in the chat format, and it will display the prefix.
+
 ##### File Snippet
 ```
 Chat:
