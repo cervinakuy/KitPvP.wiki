@@ -1,5 +1,9 @@
 The default built-in menu feature to easily access and select kits.
 
+For those interested in a more advanced menu experience, plugins such as [DeluxeMenus](https://www.spigotmc.org/resources/deluxemenus.11734/), [AnimatedMenu](https://www.spigotmc.org/resources/animated-menu.4690/) can offer that functionality. KitPvP only features a simple and streamlined menu experience. Please see the [Items](https://github.com/cervinakuy/KitPvP/wiki/config.yml#items) section for more details on incorporating an alternative menu system.
+
+A copy of the default menu.yml can be found [here](https://github.com/cervinakuy/KitPvP/blob/master/src/main/resources/menu.yml).
+
 # Index
 
 ### General Settings
