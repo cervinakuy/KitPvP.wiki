@@ -164,7 +164,7 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 ---
 
 ### `Combat` → `ArrowHit`
-Message sent to a shooter when a player is hit with their arrow.
+Message sent to a shooter when an arrow shot hits another player, displaying their target's health.
 
 A shooter must have the permission **kp.arrowmessage** in order for this message to display.
 
@@ -183,7 +183,7 @@ A shooter must have the permission **kp.arrowmessage** in order for this message
 ---
 
 ### `Combat` → `ArrowReturn`
-Gives a shooter an arrow for each successful shot.
+Rewards a successful arrow shot with another arrow to the shooter's inventory.
 
 A shooter must have the permission **kp.arrowreturn** in order to receive an arrow.
 
@@ -223,6 +223,8 @@ Rewards a player with a configurable amount of soups after killing another playe
 
 ### `Kill` → `Commands`
 Commands run upon kill in an arena.
+
+**Please note**: commands in this section must use %killer%, not %player%
 
 This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
 
@@ -265,6 +267,8 @@ This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitP
 ### `Death` → `Commands`
 Commands run upon death in an arena.
 
+**Please note**: commands in this section must use %victim%, not %player%
+
 This section follows a typical KitPvP [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
 
 ---
@@ -301,11 +305,11 @@ This section follows a typical KitPvP [Command](https://github.com/cervinakuy/Ki
 This section manages all Player Tracker (compass) options.
 
 * **`Name`** - name of the Player Tracker item
-* **`Message`** - message displayed and constantly updated to the nearest player
+* **`Message`** - the message shown on the compass when tracking begins
   * `%nearestplayer%` - name of the nearest player
   * `%distance%` - distance (in blocks) of the nearest player
-* **`NoneOnline`** - message displayed if there are no players with kits in the arena
-* **`TrackBelowY`** - bound to only track players below this specific y-coordinate (useful for servers with high spawns)
+* **`NoneOnline`** - message displayed if there are no kitted players in the arena
+* **`TrackBelowY`** - for servers with high spawns, this option makes the tracker only track below a certain y-coordinate to avoid tracking players outside of the arena
 
 ##### File Snippet
 ```
@@ -321,11 +325,11 @@ This section manages all Player Tracker (compass) options.
 This section manages soups within arenas.
 
 * **`Name`** - name of the soup item. If a mushroom stew item does not have this name it will be treated like a normal mushroom stew item
-* **`RegenAmount`** - amount of health given upon soup use. 1 = half a heart
-* **`RemoveAfterUse`** - whether to make a soup disappear after use. If set to false, an empty bowl will be placed in place of the soup
+* **`RegenAmount`** - amount of health given upon soup use. 1 = half a heart, therefore 6 = 3 hearts
+* **`RemoveAfterUse`** - whether to remove the soup entirely from the inventory after use, or to place an empty soup (bowl)
 * **`Lore`** - lore of a soup
-* **`Sound`** - sound played after using a soup
-* **`Pitch`** - pitch of the sound played after using a soup
+* **`Sound`** - sound played to the player when a soup is used
+* **`Pitch`** - pitch of the sound played when a soup is used
 * **`Enabled`** - whether to enable soups at all
 
 ##### File Snippet
