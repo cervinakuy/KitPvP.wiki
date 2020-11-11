@@ -90,7 +90,7 @@ Chat:
 
 ---
 
-### `Combat ` → `HitSound`
+### `Combat` → `HitSound`
 Sound played when a player hits another player.
 
 This section follows a typical KitPvP [Sound](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#sound) format.
