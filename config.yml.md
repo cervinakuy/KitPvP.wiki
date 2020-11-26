@@ -277,7 +277,7 @@ This section follows a typical KitPvP [Command](https://github.com/cervinakuy/Ki
 ### `Death` → `Messages`
 Death messages sent in chat upon death.
 
-* **`Enabled** - whether death messages are sent in chat at all
+* **`Enabled`** - whether death messages are sent in chat at all
 
 ##### File Snippet
 ```
