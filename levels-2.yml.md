@@ -20,6 +20,7 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 # Descriptions
 
 ### `Options` → `Experience-To-Level-Up`
+The amount of experience needed to level up. Currently, this number applies to all levels equally.
 
 ##### File Snippet
 ```
@@ -29,6 +30,7 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 ---
 
 ### `Options` → `Experience-Given-On-Kill`
+The amount of experience given on kill of another player.
 
 ##### File Snippet
 ```
@@ -38,6 +40,7 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 ---
 
 ### `Options` → `Experience-Taken-On-Death`
+The amount of experience removed (from the victim) upon death.
 
 ##### File Snippet
 ```
@@ -47,6 +50,7 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 ---
 
 ### `Options` → `Minimum-Level`
+The minimum level set when a player has no prior stats.
 
 ##### File Snippet
 ```
@@ -56,6 +60,7 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 ---
 
 ### `Options` → `Maximum-Level`
+The maximum level. This can be set to any number, but if set to anything above 100, there must be a [Level]() section to accompany each. Otherwise, there will be errors in console among other problems.
 
 ##### File Snippet
 ```
@@ -65,8 +70,9 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 ---
 
 ### `Commands-On-Level-Up`
+Commands run on **any** level up.
 
-
+This section follows a typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format.
 
 ---
 
