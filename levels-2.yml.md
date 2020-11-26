@@ -6,10 +6,10 @@ A copy of the default levels.yml can be found [here](https://github.com/cervinak
 
 ### General Settings
 * [`Experience-To-Level-Up`](#options--experience-to-level-up)
-* [`Experience-Given-On-Kill`]()
-* [`Experience-Taken-On-Death`]()
-* [`Minimum-Level`]()
-* [`Maximum-Level`]()
+* [`Experience-Given-On-Kill`](#options--experience-given-on-kill)
+* [`Experience-Taken-On-Death`](#options--experience-taken-on-death)
+* [`Minimum-Level`](#options--minimum-level)
+* [`Maximum-Level`](#options--maximum-level)
 
 ### Commands On Level Up
 * [`Commands-On-Level-Up`]()
