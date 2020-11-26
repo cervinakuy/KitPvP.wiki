@@ -68,6 +68,9 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 * [`ToSpawnOnJoin`](#arena--tospawnonjoin)
 * [`DeathParticles`](#arena--deathparticles)
 
+### Other Settings
+* [`AutomaticallyAddKitToMenu`](#other--automaticallyaddkittomenu)
+
 # Descriptions
 
 ### `Items`
@@ -642,4 +645,14 @@ Whether to spawn red particles at a player's death point in an arena.
 ##### File Snippet
 ```
   DeathParticles: true
+```
+
+---
+
+### `Other` → `AutomaticallyAddKitToMenu`
+Automatically creates an entry in the menu.yml after creating a kit.
+
+##### File Snippet
+```
+  AutomaticallyAddKitToMenu: true
 ```
