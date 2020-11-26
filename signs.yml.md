@@ -8,7 +8,7 @@ There are currently 6 different types of signs:
 * Clear Kit Sign
 * Stats Sign
 
-**Kit Signs Format**
+#### Kit Signs Format
 ```
 [kitpvp]
   kit
@@ -16,7 +16,7 @@ There are currently 6 different types of signs:
 ```
 Please note the kit name must be _identical_ to the kit file name, and match casing as well.
 
-**Arena Signs Format**
+#### Arena Signs Format
 ```
 [kitpvp]
   arena
@@ -24,25 +24,25 @@ Please note the kit name must be _identical_ to the kit file name, and match cas
 ```
 Please note the arena name must be _identical_ to the arena world name, and match casing as well.
 
-**Refill Soup Sign Format**
+#### Refill Soup Sign Format
 ```
 [kitpvp]
  refill
 ```
 
-**Kit Menu Sign Format**
+#### Kit Menu Sign Format
 ```
 [kitpvp]
   menu
 ```
 
-**Clear Kit Sign Format**
+#### Clear Kit Sign Format
 ```
 [kitpvp]
  clear
 ```
 
-**Stats Sign Format**
+#### Stats Sign Format
 ```
 [kitpvp]
  stats
