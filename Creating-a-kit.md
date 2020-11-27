@@ -3,9 +3,11 @@
    * Item data
       * Name
       * Lore
+      * Material
       * Amount
       * Enchantments
       * Durability
+      * Dye
       * Potions (normal, splash, lingering)
       * Skulls or Heads
    * Potion effects
@@ -32,22 +34,25 @@ At the top of every kit file, there is a `Kit` section. This section includes th
       * `Cooldown: 10S`
 
 ### Adding the kit to the kit menu
-When you finish creating a kit, they are not automatically added to the menu. To do so, you need to modify the `menu.yml` file. Adding a new menu item is simple if you are careful. It is recommended you copy and paste the `Example` item at the bottom of the `menu.yml`, and simply modify it for your new kit. Make sure the indentation matches other items in the file, or else the menu will throw errors and likely not open. Here is an example for a new kit called `Knight` with comments:
+With the default configuration, KitPvP will automatically add a placeholder item to the menu upon kit creation. The generated section will appear as the following:
 
 ```
-Knight:
-  Name: '&a&lKnight Kit' # the name that appears as the item name in the menu
-  Item: WOOD_SWORD # the item that appears as the item in the menu
-  Slot: 24 # the slot in the menu, MUST be unique
-  Lore: # the text that appears under the item name in the menu
-  - '&7This is the lore of the item'
-  - '&7in the kit menu'
-  Commands:
-    Left-Click: # commands run when left clicking the item in the menu
-    - 'player: kp kit Knight'
-    Right-Click: # commands run when right clicking the item in the menu
-    - 'player: kp preview Knight'
-    Enabled: true # toggles the commands
+    '0':
+      Name: '&a&ltest Kit' # name of the item in the menu
+      Material: BEDROCK # material of the item in the menu
+      Lore: # lore of the item in the menu
+      - '&7This information can be modified in the'
+      - '&7menu.yml file. To disable automatic adding to the'
+      - '&7menu, disable AutomaticallyAddKitToMenu in the'
+      - '&7config.yml.'
+      - ' '
+      - '&e&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands: # commands associated with this menu item
+        Left-Click: # commands run when left clicking this menu item
+        - 'player: kp kit test'
+        Right-Click: # commands run when right clicking this menu item
+        - 'player: kp preview test'
 ```
 
-It is important that you change the `Left-Click` and `Right-Click` commands include the correct kit name.
+The above information should be easy to modify to your liking. To disable automatic adding to the menu.yml, disable [AutomaticallyAddKitToMenu](https://github.com/cervinakuy/KitPvP/wiki/config.yml#other--automaticallyaddkittomenu). However, if this option is disabled, you must manually add new kits to the menu.yml.
