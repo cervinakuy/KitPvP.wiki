@@ -1,5 +1,3 @@
-This is under construction
-
 ### `Sound`
 A typical sound section format in configuration files.
 
