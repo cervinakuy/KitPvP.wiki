@@ -47,6 +47,6 @@ Commands:
 The above code would execute `/say Hello, this command is run from the console!` from the console, followed by `/eco give %player% 100` again from the console, and finally `/spawn` from the player.
 
 #### Sample usages
-Commands can be used to extend KitPvP's reach to integration of other plugins, like some of the following:
+Commands can be used to extend the plugin's reach to integration of other plugins, like some of the following:
 * `'console: eco give %player% 10'` - would give the player $10 if Vault is installed
 * `'player: hub'` - would teleport the player back to the hub if a hub plugin is installed
