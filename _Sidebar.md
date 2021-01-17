@@ -6,6 +6,7 @@
 ### File Documentation
 * [config.yml](https://github.com/cervinakuy/KitPvP/wiki/config.yml)
 * [killstreaks.yml](https://github.com/cervinakuy/KitPvP/wiki/killstreaks.yml)
+* [menu.yml](https://github.com/cervinakuy/KitPvP/wiki/menu.yml)
 * [levels.yml](https://github.com/cervinakuy/KitPvP/wiki/levels.yml)
 * [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
 * [abilities.yml](https://github.com/cervinakuy/KitPvP/wiki/abilities.yml)
@@ -15,6 +16,7 @@
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Creating custom arena items](https://github.com/cervinakuy/KitPvP/wiki/Creating-custom-arena-items)
 * Working with the API
+* [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
 
 ### Contributing
 * [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/blob/master/.github/CONTRIBUTING.md)
