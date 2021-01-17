@@ -8,6 +8,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 ### File Documentation
 * [config.yml](https://github.com/cervinakuy/KitPvP/wiki/config.yml)
 * [killstreaks.yml](https://github.com/cervinakuy/KitPvP/wiki/killstreaks.yml)
+* [menu.yml](https://github.com/cervinakuy/KitPvP/wiki/menu.yml)
 * [levels.yml](https://github.com/cervinakuy/KitPvP/wiki/levels.yml)
 * [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
 * [abilities.yml](https://github.com/cervinakuy/KitPvP/wiki/abilities.yml)
