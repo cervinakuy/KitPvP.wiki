@@ -14,7 +14,6 @@
 
 ### Other
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
-* [Creating custom arena items](https://github.com/cervinakuy/KitPvP/wiki/Creating-custom-arena-items)
 * Working with the API
 * [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
 
