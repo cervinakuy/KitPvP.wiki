@@ -86,14 +86,14 @@ Besides the two default items, custom arena items can also be added. A sample cu
   * **`Menu`** - whether to open the built-in KitPvP kit menu
   * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to open a menu from an external menu plugin
 * **`Leave`** - section relating to the leave item
- * **`Enabled`** - whether to give this item at all
- * **`Name`** - name of the leave item
- * **`Material`** - the type of material used for the leave item
- * **`Slot`** - inventory item slot where the leave item is given (0 is the first slot, 1 is the second slot, and so on)
- * **`BungeeCord`** - allows the leave item to send a player to a specific BungeeCord server, disable if not using BungeeCord
-   * **`Server`** - the exact (including case) server name to send the player to
-   * **`Enabled`** - whether to enable sending the player to a BungeeCord server (if not using BungeeCord, disable this)
- * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to send teleport/send a player to a different world if not using BungeeCord
+  * **`Enabled`** - whether to give this item at all
+  * **`Name`** - name of the leave item
+  * **`Material`** - the type of material used for the leave item
+  * **`Slot`** - inventory item slot where the leave item is given (0 is the first slot, 1 is the second slot, and so on)
+  * **`BungeeCord`** - allows the leave item to send a player to a specific BungeeCord server, disable if not using BungeeCord
+    * **`Server`** - the exact (including case) server name to send the player to
+    * **`Enabled`** - whether to enable sending the player to a BungeeCord server (if not using BungeeCord, disable this)
+  * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to send teleport/send a player to a different world if not using BungeeCord
 
 ##### Example custom arena item
 ```
