@@ -16,6 +16,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 
 ### Other
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
+* [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * Working with the API
 * [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
 
