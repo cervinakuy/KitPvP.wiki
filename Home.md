@@ -15,6 +15,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 
 ### Other
+* [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * Working with the API
