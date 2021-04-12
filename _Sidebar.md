@@ -13,6 +13,7 @@
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 
 ### Other
+* [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * Working with the API
 * [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
