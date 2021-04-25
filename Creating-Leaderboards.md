@@ -1,3 +1,5 @@
+### Description
+
 Leaderboards display information about top players and their stats. The currently tracked stats are as follows:
 * Kills
 * Deaths
