@@ -10,3 +10,5 @@ Once successfully setup, players should receive these permissions to be able to 
 * **`kp.command.preview`**
 
 For other permissions, please see the "Commands & Permissions" section on the [KitPvP plugin page](https://www.spigotmc.org/resources/27107/).
+
+**If still encountering issues with permissions**, please reach out to the [LuckPerms discord](https://discord.com/invite/luckperms). The staff are experienced and will be able to answer questions quickly and effectively regarding any LuckPerms problem you may have. The permissions in KitPvP have been tested numerous times, and are *not* broken.
