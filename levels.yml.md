@@ -81,6 +81,7 @@ This section holds all the individual Level sections.
 
 * **`<level number>`** - the section header is the level number
   * **`Prefix`** - the prefix used in the [Chat](https://github.com/cervinakuy/KitPvP/wiki/config.yml#chat) formatting for players of this level
+  * **`Experience-Required`** - an optional option which ignores the value set for Experience-To-Level-Up, and uses this value instead for this specific level
   * **`Commands`** - an optional section which includes commands to be run when a player levels up to this specific level. Follows a typical [Commands](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) section format, and also supporting the `%level%` placeholder which is the specific level number
 
 ##### Sample Level Section
