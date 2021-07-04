@@ -11,6 +11,7 @@
       * Potions (normal, splash, lingering)
       * Skulls or Heads
    * Potion effects
+   * Max Health
 * When ready, type `/kp create <kitname>`, or `/kp create Test` for example
 
 After the kit is successfully created, there will be a new .yml file with the matching kit name under `~/plugins/KitPvP/kits`. This is where you would modify anything about your kit data if you so desire.
