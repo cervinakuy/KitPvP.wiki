@@ -88,6 +88,7 @@ This section holds all the individual Level sections.
 ```
     10:
       Prefix: '&7Level %level%'
+      Experience-Required: 69
       Commands:
       - 'console: say Congratulations to %player% for reaching Level %level%!'
       - 'console: give %player% diamond 1'
