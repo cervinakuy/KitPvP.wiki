@@ -26,8 +26,6 @@ The "Return to Hub" arena item, which by default is a clock / watch, typically r
 #### Multiworld Setup
 1. Navigate to the config.yml under the `Items` section
 2. Ensure `Leave` → `BungeeCord` → `Enabled` is set to `false`
-3. Set `Leave` → `Multiworld` → `Enabled` to `true`
-4. Change `Leave` → `Multiworld` → `World` to your Hub world name (example: `Lobby`)
-   - Note that players will be teleported to the world spawn, which can be set using the vanilla command `/setworldspawn`
+3. Add any relevant commands to `Commands` (using the [correct format](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands)) to regularly teleport a player back to the lobby or hub (for example: `/warp Lobby`)
 
 After doing the appropriate steps from above, run `/kp reload`, rejoin the server, and the arena item should now properly function.
