@@ -37,6 +37,9 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 ### TNT Settings
 * [`TNT`](#tnt)
 
+### Preview Menu Back Arrow Settings
+* [`PreviewMenuBackArrowCommands`](#previewmenubackarrowcommands)
+
 ### Commands Settings
 * [`Alias`](#commands--alias)
 
@@ -58,6 +61,7 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 * [`PreventChestOpen`](#arena--preventchestopen)
 * [`PreventFallDamage`](#arena--preventfalldamage)
 * [`PreventDeathDrops`](#arena--preventdeathdrops)
+* [`PreventArenaSignUseWithKit`](#arena--preventarenasignusewithkit)
 * [`KeepWeatherAtSunny`](#arena--keepweatheratsunny)
 * [`GiveItemsOnClear`](#arena--giveitemsonclear)
 * [`GiveItemsOnRespawn`](#arena--giveitemsonrespawn)
@@ -366,6 +370,17 @@ TNT:
 
 ---
 
+### `PreviewMenuBackArrowCommands`
+The commands that are executed when clicking the "Back" arrow in the kit preview menu.
+
+##### File Snippet
+```
+PreviewMenuBackArrowCommands:
+- 'player: kp menu'
+```
+
+---
+
 ### `Commands` → `Alias`
 This section manages command aliases.
 
@@ -565,6 +580,16 @@ Whether to keep the weather at sunny in an arena.
 ##### File Snippet
 ```
   KeepWeatherAtSunny: true
+```
+
+---
+
+### `Arena` → `PreventArenaSignUseWithKit`
+Whether to prevent the usage of arena signs (only arena signs!) if the player has a kit.
+
+##### File Snippet
+```
+  PreventArenaSignUseWithKit: true
 ```
 
 ---
