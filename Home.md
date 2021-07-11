@@ -1,6 +1,6 @@
 This wiki primarily focuses on the installation and details of KitPvP, in hopes of answering commonly asked questions and making setup as easy as possible.
 
-### Tutorials
+### Setup Tutorials
 * [Installation](https://github.com/cervinakuy/KitPvP/wiki/Installation)
 * [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
 * [Creating an ability](https://github.com/cervinakuy/KitPvP/wiki/Creating-an-ability)
@@ -13,6 +13,9 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 * [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
 * [abilities.yml](https://github.com/cervinakuy/KitPvP/wiki/abilities.yml)
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
+
+### Guides
+* [Creating Leaderboard holograms](https://github.com/cervinakuy/KitPvP/wiki/Creating-Leaderboard-holograms)
 
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
