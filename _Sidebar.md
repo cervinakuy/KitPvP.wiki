@@ -1,4 +1,4 @@
-### Tutorials
+### Setup Tutorials
 * [Installation](https://github.com/cervinakuy/KitPvP/wiki/Installation)
 * [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
 * [Creating an ability](https://github.com/cervinakuy/KitPvP/wiki/Creating-an-ability)
@@ -12,9 +12,13 @@
 * [abilities.yml](https://github.com/cervinakuy/KitPvP/wiki/abilities.yml)
 * [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 
+### Guides
+* [Creating Leaderboard holograms](https://github.com/cervinakuy/KitPvP/wiki/Creating-Leaderboard-holograms)
+
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
+* [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * Working with the API
 * [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
 
