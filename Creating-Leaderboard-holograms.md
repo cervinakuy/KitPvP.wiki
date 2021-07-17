@@ -1,6 +1,6 @@
 ![In-Game Leaderboards](https://i.imgur.com/vkj0ayM.png)
 
-### Requirements
+### Plugin Requirements
 * [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) - to create holograms
   * or an alternative hologram plugin that supports or has a PlaceholderAPI extension
 * [HolographicExtension](https://www.spigotmc.org/resources/holographicextension.18461/)
