@@ -23,6 +23,7 @@ Scoreboard:
 ```
 
 ### Important Notes
+- For performance reasons, the scoreboard will only refresh upon kill or death (which is typically when any values / placeholders would update anyway, like money for example). If this is undesirable, an external scoreboard plugin may be used in place of the built-in scoreboard
 - To update the scoreboard without restarting your server, edit and save your scoreboard.yml then run /kp reload. The scoreboard will be updated upon rejoining an arena/server
 - All lines support [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
 - There can only be 16 lines with each supporting up to 32 characters, not including color codes. If this threshold is passed, the scoreboard will not display and errors will appear in the console
