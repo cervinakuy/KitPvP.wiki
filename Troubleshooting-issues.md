@@ -20,7 +20,7 @@ This is likely because your server is running outdated or unsupported software. 
 ### Still experiencing issues?
 
 If any of the above solutions did not fix your issue, please concisely describe your issue at one of the following places with a screenshot of /kp debug and if applicable, a pastebin.com of the error. The following are ordered by how quickly you will likely receive a response:
-* [Support Discord](https://discord.gg/GtXQKZ6)
+* [Support Discord](https://discord.gg/Hfej6UR8Bk)
 * [Report an issue](https://github.com/cervinakuy/KitPvP/issues)
 * [Discussion Page](https://www.spigotmc.org/threads/kitpvp-1-8-1-15-custom-kits-scoreboard-gui-levels-kill-streaks-abilities-more.168216/)
 * [Private message the developer](https://spigotmc.org/conversations/add?to=Cervinakuy)
