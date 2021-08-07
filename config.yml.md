@@ -43,9 +43,6 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 ### Commands Settings
 * [`Alias`](#commands--alias)
 
-### Storage Settings
-* [`Storage`](#storage)
-
 ### Arena Settings
 * [`ClearPotionEffectsOnJoin`](#arena--clearpotioneffectsonjoin)
 * [`ClearInventoryOnJoin`](#arena--clearinventoryonjoin)
@@ -397,35 +394,6 @@ Commands:
     Kit: false
     Kits: false
     Stats: false
-```
-
----
-
-### `Storage`
-Manages how KitPvP stores its information and data.
-
-* **`Type`** - type of storage, available options:
-  * `MySQL` - uses MySQL database storage
-  * `YAML` - uses flatfile and local storage
-* **`MySQL`** - section only relevant if `Type` above is set to `MySQL`
-  * **`Host`** - MySQL host address
-  * **`Database`** - name of the database
-  * **`Table`** - table to place data
-  * **`Port`** - MySQL port
-  * **`Username`** - MySQL user name
-  * **`Password`** - MySQL user password
-
-##### File Snippet
-```
-Storage:
-  Type: YAML
-  MySQL:
-    Host: planetgallium.com
-    Database: kitpvp
-    Table: kitpvp_userdata
-    Port: 3306
-    Username: walrus
-    Password: supersecretpassword
 ```
 
 ---
