@@ -4,6 +4,7 @@
 * [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) - to create holograms
   * or an alternative hologram plugin that supports or has a PlaceholderAPI extension
 * [HolographicExtension](https://www.spigotmc.org/resources/holographicextension.18461/)
+   * This plugin depends on [ProtocolLib](https://www.spigotmc.org/resources/1997/)
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 ### Placeholders
