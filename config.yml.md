@@ -315,7 +315,7 @@ This section manages all Player Tracker (compass) options.
   * `%distance%` - distance (in blocks) of the nearest player
 * **`NoneOnline`** - message displayed if there are no kitted players in the arena
 * **`TrackBelowY`** - for servers with high spawns, this option makes the tracker only track below a certain y-coordinate to avoid tracking players outside of the arena
-* **`RefreshOnlyWhenHeld`** - if enabled, the Player Tracker will only refresh tracking when the item is held by the player - improving performance. If disabled, the player tracker will constantly refresh even not being held by the player
+* **`RefreshOnlyWhenHeld`** - if enabled, the Player Tracker will only refresh tracking when the item is held by the player - improving performance. If disabled, the player tracker will constantly refresh even when not being held by the player
 
 ##### File Snippet
 ```
