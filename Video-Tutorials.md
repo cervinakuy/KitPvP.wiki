@@ -1,18 +1,23 @@
-### English - Video Tutorial by Server.pro
+**English - Video Tutorial by Server.pro** (via [YouTube](https://www.youtube.com/watch?v=VAEScKWrKio&ab_channel=Server.pro))
+
 [![name](https://i.imgur.com/9lvytAL.jpg)](https://www.youtube.com/watch?v=VAEScKWrKio&ab_channel=Server.pro)
 
 
-### English - Video Tutorial by @reedk106
-Link here
 
-### [Outdated] Japanese - Video Tutorial by @Sefyy
-Link here
+**English - Video Tutorial by @reedk106** (via [YouTube](https://www.youtube.com/watch?v=5-scfcAbvLU&ab_channel=MorKyl))
+
+[![name](https://i.imgur.com/GJWdRij.jpg)](https://www.youtube.com/watch?v=5-scfcAbvLU&ab_channel=MorKyl)
+
+
+[Outdated] **Japanese - Video Tutorial by @Sefyy** (via [YouTube](https://www.youtube.com/watch?v=EPejpS4oLak&ab_channel=%E3%81%9B%E3%81%B5%E3%81%83))
+
+[![name](https://i.imgur.com/C1AtR8w.jpg)](https://www.youtube.com/watch?v=EPejpS4oLak&ab_channel=%E3%81%9B%E3%81%B5%E3%81%83)
 
 ***
 
 # Legacy Tutorials
 
-### English - Video Tutorial by @LtJim007
+### English - Video Tutorial by @LtJim007 (via YouTube)
 Link here
 
-### English - Video Tutorial by @reedk106
+### English - Video Tutorial by @reedk106 (via YouTube)
