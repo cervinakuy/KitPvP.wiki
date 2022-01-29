@@ -17,7 +17,10 @@
 
 # Legacy Tutorials
 
-### English - Video Tutorial by @LtJim007 (via YouTube)
-Link here
+**[Legacy] English - Video Tutorial by @LtJim007** (via [YouTube](https://www.youtube.com/watch?v=z_5Fp_FVgEs&ab_channel=LtJim007))
 
-### English - Video Tutorial by @reedk106 (via YouTube)
+[![name](https://i.imgur.com/zNH2Jsj.jpg)](https://www.youtube.com/watch?v=z_5Fp_FVgEs&ab_channel=LtJim007)
+
+**[Legacy] English - Video Tutorial by @reedk106** (via [YouTube](https://www.youtube.com/watch?v=BAzsXKYDUz8&ab_channel=MorKyl))
+
+[![name](https://i.imgur.com/owOoNVE.jpg)](https://www.youtube.com/watch?v=BAzsXKYDUz8&ab_channel=MorKyl)
