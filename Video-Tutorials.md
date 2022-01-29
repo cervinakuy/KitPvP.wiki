@@ -1,5 +1,5 @@
 ### English - Video Tutorial by Server.pro
-[![name](https://i.imgur.com/l8xvSx6.jpg)](https://www.youtube.com/watch?v=VAEScKWrKio&ab_channel=Server.pro)
+[![name](https://i.imgur.com/9lvytAL.jpg)](https://www.youtube.com/watch?v=VAEScKWrKio&ab_channel=Server.pro)
 
 
 ### English - Video Tutorial by @reedk106
