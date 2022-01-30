@@ -21,7 +21,7 @@
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
-* [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
+* [Setting up a permissions plugin](https://github.com/cervinakuy/KitPvP/wiki/Setting-up-a-permissions-plugin)
 * Working with the API
 
 ### Contributing
