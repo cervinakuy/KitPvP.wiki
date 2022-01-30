@@ -19,6 +19,7 @@ This wiki primarily focuses on the installation and details of KitPvP, in hopes 
 
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
+* [PlaceholderAPI placeholders](https://github.com/cervinakuy/KitPvP/wiki/PlaceholderAPI-placeholders)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * Working with the API
