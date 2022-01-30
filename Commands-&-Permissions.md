@@ -65,6 +65,7 @@
 * **`kp.arrowreturn`** Gives an arrow back to the shooter if shot was successful and hit a player
 * **`kp.cooldownbypass`** Players with this permission bypass any kit cooldown
 * **`kp.levelbypass.<level>`** Players with this permission bypass up to a certain kit level
+* **`kp.xpmultiplier.<number value>`** Players with this permission receive <number value>x more XP (supports decimals too, ie 1.5)
 
 ### Commands
 * **`kp.command.reload`** Give access to /kp reload
