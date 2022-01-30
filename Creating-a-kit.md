@@ -33,7 +33,7 @@ At the top of every kit file, there is a `Kit` section. This section includes th
       * `Cooldown: 10H:15S`
       * `Cooldown: 7D`
       * `Cooldown: 10S`
-* `Health` is the amount of max health the player will have upon kit selection. By default, this is set to 20 (full health). 1 = half a heart. To disable changing the players health upon kit selection, simply remove remove this line altogether
+* `Health` is the amount of max health the player will have upon kit selection. By default, this is set to 20 (full health). 1 = half a heart. To disable changing the player's health upon kit selection, simply remove remove this line altogether
 
 ### Adding the kit to the kit menu
 With the default configuration, KitPvP will automatically add a placeholder item to the menu upon kit creation. The generated section will appear as the following:
