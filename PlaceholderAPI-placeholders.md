@@ -18,6 +18,6 @@
 %kitpvp_top_deaths_player_<rank>% \
 %kitpvp_top_deaths_amount_<rank>% \
 %kitpvp_top_level_player_<rank>% \
-%kitpvp_top_level_amount_<rank>% \
+%kitpvp_top_level_amount_<rank>%
 
 <rank> is an integer / number value, where 1 is the top ranked player in the specific leaderboard category
