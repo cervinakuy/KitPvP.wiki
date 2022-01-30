@@ -10,18 +10,19 @@
 * [levels.yml](https://github.com/cervinakuy/KitPvP/wiki/levels.yml)
 * [scoreboard.yml](https://github.com/cervinakuy/KitPvP/wiki/scoreboard.yml)
 * [abilities.yml](https://github.com/cervinakuy/KitPvP/wiki/abilities.yml)
-* [signs.yml](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
+* [signs.yml (+ sign formats)](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 
-### Guides
+### Feature Documentation
 * [Creating Leaderboard holograms](https://github.com/cervinakuy/KitPvP/wiki/Creating-Leaderboard-holograms)
+* [PlaceholderAPI placeholders](https://github.com/cervinakuy/KitPvP/wiki/PlaceholderAPI-placeholders)
+
 
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
-* [PlaceholderAPI placeholders](https://github.com/cervinakuy/KitPvP/wiki/PlaceholderAPI-placeholders)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
-* Working with the API
 * [Permissions](https://github.com/cervinakuy/KitPvP/wiki/Permissions)
+* Working with the API
 
 ### Contributing
 * [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/blob/master/.github/CONTRIBUTING.md)
