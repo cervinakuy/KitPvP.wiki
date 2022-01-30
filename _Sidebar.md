@@ -1,3 +1,5 @@
+This wiki primarily focuses on the installation and details of KitPvP, in hopes of answering commonly asked questions and making setup as easy as possible.
+
 ### Setup Tutorials
 * [Installation](https://github.com/cervinakuy/KitPvP/wiki/Installation)
 * [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
@@ -17,6 +19,7 @@
 
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
+* [PlaceholderAPI placeholders](https://github.com/cervinakuy/KitPvP/wiki/PlaceholderAPI-placeholders)
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * Working with the API
