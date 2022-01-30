@@ -13,9 +13,9 @@
 * [signs.yml (+ sign formats)](https://github.com/cervinakuy/KitPvP/wiki/signs.yml)
 
 ### Feature Documentation
+* [Commands & Permissions](https://github.com/cervinakuy/KitPvP/wiki/Commands-&-Permissions)
 * [Creating Leaderboard holograms](https://github.com/cervinakuy/KitPvP/wiki/Creating-Leaderboard-holograms)
 * [PlaceholderAPI placeholders](https://github.com/cervinakuy/KitPvP/wiki/PlaceholderAPI-placeholders)
-
 
 ### Other
 * [Typical Formats](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats) (command format, sound format)
