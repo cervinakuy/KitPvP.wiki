@@ -8,6 +8,9 @@
 
 [![name](https://i.imgur.com/GJWdRij.jpg)](https://www.youtube.com/watch?v=5-scfcAbvLU&ab_channel=MorKyl)
 
+**Czech - Video Tutorial by Evers** (via [YouTube](https://www.youtube.com/watch?v=q-W2NZQNSio&ab_channel=Evers))
+
+[![name](https://i.imgur.com/ptSekdb.jpg)](https://www.youtube.com/watch?v=q-W2NZQNSio&ab_channel=Evers)
 
 (Outdated) **Japanese - Video Tutorial by @Sefyy** (via [YouTube](https://www.youtube.com/watch?v=EPejpS4oLak&ab_channel=%E3%81%9B%E3%81%B5%E3%81%83))
 
