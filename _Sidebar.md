@@ -22,7 +22,7 @@
 * [Troubleshooting issues](https://github.com/cervinakuy/KitPvP/wiki/Troubleshooting-issues)
 * [Common Issues](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues)
 * [Setting up a permissions plugin](https://github.com/cervinakuy/KitPvP/wiki/Setting-up-a-permissions-plugin)
-* Working with the API
+* [Working with the API](https://github.com/cervinakuy/KitPvP/wiki/Working-with-the-API)
 
 ### Contributing
 * [Collaboration guide and expectations](https://github.com/cervinakuy/KitPvP/blob/master/.github/CONTRIBUTING.md)
