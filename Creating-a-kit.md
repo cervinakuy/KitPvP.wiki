@@ -64,4 +64,4 @@ The above information should be easy to modify to your liking. To disable automa
 Kits can easily be deleted from the kits system by using `/kp delete <kitname>`. Alternatively, the actual kit file can also be removed from the `kits` folder, and upon `/kp reload`, the kit will no longer exist in the kits system. `/kp delete <kitname>` is the more recommended approach.
 
 After deleting the kit from the kits system, it may also need to be removed from the kit menu (if an item is present for it in the menu, that is). Inside the menu.yml, remove the entire item section pertaining to that kit. An example of a full item section can be found [above](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit#adding-the-kit-to-the-kit-menu). Be sure to use caution when removing the item section, as any accidental syntax errors may cause the menu to stop working. It is always recommended to use [.yml syntax checker](https://yaml.helpch.at/) after changing a configuration file to avoid breaking any aspect of the plugin.
-<a href="http://..." target="_blank">external link</a>
+<a href="youtube.com" target="_blank">external link</a>
