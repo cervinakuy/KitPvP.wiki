@@ -18,7 +18,7 @@
 After the kit is successfully created, there will be a new .yml file with the matching kit name under `~/plugins/KitPvP/kits`. This is where you would modify anything about your kit data if you so desire.
 
 ### Kit editing
-At the moment, the only recommended way to "edit" a kit to delete the kit using `/kp delete <kitname>`, and recreate it using `/kp create <kitname>`. However, you can also modify the actual kit file which is a bit more tedious. Kit files by default should be very easy to read and understand, but please note that any syntax mistakes (such as pressing tab in the file instead of using spaces) could and most likely will result in that kit breaking.
+At the moment, the only recommended way to "edit" a kit is to delete the kit using `/kp delete <kitname>`, and recreate it using `/kp create <kitname>`. However, you can also modify the actual kit file which is a bit more tedious. Kit files by default should be very easy to read and understand, but please note that any syntax mistakes (such as pressing tab in the file instead of using spaces) could and most likely will result in that kit breaking.
 
 ### Changing kit settings
 At the top of every kit file, there is a `Kit` section. This section includes three different options which are only customizable via the kit file, and not in-game:
@@ -40,7 +40,7 @@ At the top of every kit file, there is a `Kit` section. This section includes th
 With the default configuration, KitPvP will automatically add a placeholder item to the menu upon kit creation. The generated section will appear as the following:
 
 ```
-    '0':
+    '0': # slot in the menu
       Name: '&a&ltest Kit' # name of the item in the menu
       Material: BEDROCK # material of the item in the menu
       Lore: # lore of the item in the menu
@@ -59,3 +59,7 @@ With the default configuration, KitPvP will automatically add a placeholder item
 ```
 
 The above information should be easy to modify to your liking. To disable automatic adding to the menu.yml, disable [AutomaticallyAddKitToMenu](https://github.com/cervinakuy/KitPvP/wiki/config.yml#other--automaticallyaddkittomenu). However, if this option is disabled, you must manually add new kits to the menu.yml.
+
+### Removing kits
+Kits can easily be deleted from the kits system by using /kp delete <kitname>. Alternatively, the actual kit file can also be removed from the `kits` folder, and upon `/kp reload`, the kit will no longer exist in the kits system. `/kp delete <kitname>` is the more recommended approach.
+After deleting the kit from the kits system, it may also need to be removed from the kit menu (if an item is present for it in the menu, that is). Inside the menu.yml, remove the entire item section pertaining to that kit. An example of a full item section can be found [above](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit#adding-the-kit-to-the-kit-menu). Be sure to use caution when removing the item section, as any accidental syntax errors may cause the menu to stop working. It is always recommended to use [.yml syntax checker](https://yaml.helpch.at/) after changing a configuration file to avoid breaking the plugin.
