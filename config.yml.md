@@ -77,12 +77,12 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 # Descriptions
 
 ### `Items`
-Items given upon joining an arena, clearing a kit, or respawning.
-
-Besides the two default items, custom arena items can also be added. A sample custom arena item is included at the end of this section. To give no arena items altogether, set the `Items` section to the following:
+Items given upon joining an arena, clearing a kit, or respawning. To give no arena items altogether, set the `Items` section to the following:
 ```
 Items: {}
 ```
+
+Otherwise, besides the two default items, custom arena items can also be added. A sample custom arena item is included at the end of this section. 
 
 * **`Kits`** - section relating to the kit item
   * **`Enabled`** - whether to give this item at all
