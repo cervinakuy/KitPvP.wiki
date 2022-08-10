@@ -1,4 +1,4 @@
-**config.yml**: The main configuration for KitPvP which manages many different aspects of how the plugin operates.
+The main configuration for KitPvP which manages many different aspects of how the plugin operates.
 
 Please be sure to read this page as thoroughly as possible before reaching out to anyone for assistance. The following sections are displayed in order of appearance.
 
