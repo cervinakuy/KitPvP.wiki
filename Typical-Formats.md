@@ -23,6 +23,9 @@ A typical command section format in configuration files.
 * All commands support PlaceholderAPI placeholders, assuming PlaceholderAPI and its respective expansions are installed
 * All command sections have an unlimited number of commands
 * Commands are run in order of appearance in the list
+* Built-in placeholders supported:
+  * `%player%` - the name of the player
+  * `%uuid%` - the UUID of the player
 
 By default, most, if not all, Commands sections in default configuration files will be set to the following:
 ```
