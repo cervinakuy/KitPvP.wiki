@@ -45,6 +45,10 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 ### Commands Settings
 * [`Alias`](#commands--alias)
 
+### Storage Settings
+* [`Type`](#storage--type)
+* [`MySQL`](#storage--mysql)
+
 ### Arena Settings
 * [`ClearPotionEffectsOnJoin`](#arena--clearpotioneffectsonjoin)
 * [`ClearInventoryOnJoin`](#arena--clearinventoryonjoin)
@@ -401,6 +405,31 @@ Commands:
     Kits: false
     Stats: false
 ```
+
+---
+
+### `Storage` → `Type`
+Which type of data storage to use for the stats and kit cooldown systems.
+
+Options:
+* **`sqlite`** - use SQLite, a local flatfile-based database, which will generate a storage.db file under `~/plugins/KitPvP`
+* **`mysql`** - use MySQL, a client/server-based database, see [below](#storage--mysql) for options
+
+##### File Snippet
+```
+  Type: sqlite
+```
+
+---
+
+### `Storage` → `MySQL`
+These configuration options are only applicable if [Type](#storage--type) is set to `mysql`. Otherwise, they will be ignored, and SQLite will be used instead.
+
+* **`Host`** - the MySQL host
+* **`Port`** - the MySQL port, *not* your server port
+* **`Database`** - the name of the MySQL database
+* **`Username`** - the MySQL username
+* **`Password`** - the MySQL password
 
 ---
 
