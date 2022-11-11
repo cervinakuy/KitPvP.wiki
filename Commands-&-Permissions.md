@@ -116,4 +116,4 @@
 * **`kp.ability.rhino`** Gives access to the Rhino's Kit Ability
 * **`kp.ability.vampire`** Gives access to the Vampire's Kit Ability
 * **`kp.ability.trickster`** Gives access to the Trickster's Kit Ability
-* **`kp.ability.<custom kit name here>`** Give access to custom kit ability
+* **`kp.ability.<custom ability name here>`** Give access to custom kit ability
