@@ -74,6 +74,9 @@ A copy of the default config.yml can be found [here](https://github.com/cervinak
 * [`ResetKillStreakOnLeave`](#arena--resetkillstreakonleave)
 * [`ToSpawnOnJoin`](#arena--tospawnonjoin)
 * [`DeathParticles`](#arena--deathparticles)
+* [`AbilitiesRequireKit`](#arena--abilitiesrequirekit)
+* [`AddOverflowItemsOnKit`](#arena--addoverflowitemsonkit)
+* [`DropRemainingOverflowItemsOnKit`](#arena--dropremainingoverflowitemsonkit)
 
 ### Other Settings
 * [`AutomaticallyAddKitToMenu`](#other--automaticallyaddkittomenu)
@@ -673,6 +676,38 @@ Whether to spawn red particles at a player's death point in an arena.
 ##### File Snippet
 ```
   DeathParticles: true
+```
+
+---
+
+### `Arena` → `AbilitiesRequireKit`
+Whether a kit is required to use an ability.
+
+##### File Snippet
+```
+  AbilitiesRequireKit: true
+```
+
+---
+
+### `Arena` → `AddOverflowItemsOnKit`
+If enabled, if an item's designated slot is already occupied when selecting a kit, KitPvP will try to place the new item in any open available slot in the inventory, unless the player's inventory is full.
+If disabled, if an item's designated slot is already occupied when selecting a kit, the new item will be lost.
+
+##### File Snippet
+```
+  AddOverflowItemsOnKit: true
+```
+
+---
+
+### `Arena` → `DropRemainingOverflowItemsOnKit`
+If enabled, if a player's inventory is full when selecting a kit, any remaining new kit items will be dropped on the ground at the player's feet.
+If disabled, if a player's inventory is full when selecting a kit, any remaining new kit items will be lost.
+
+##### File Snippet
+```
+  DropRemainingOverflowItemsOnKit: true
 ```
 
 ---
