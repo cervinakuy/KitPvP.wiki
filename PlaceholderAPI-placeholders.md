@@ -8,6 +8,8 @@
 %kitpvp_max_xp% - The max XP for a player’s current level \
 %kitpvp_max_level% - The max level
 
+%kitpvp_level_prefix% - The prefix from levels.yml based on the player's level
+
 ### Player
 %kitpvp_player_killstreak% - The player's current kill streak \
 %kitpvp_player_kit% - The player's current kit
