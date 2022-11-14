@@ -434,6 +434,18 @@ These configuration options are only applicable if [Type](#storage--type) is set
 * **`Username`** - the MySQL username
 * **`Password`** - the MySQL password
 
+##### File Snippet
+```
+Storage:
+  Type: sqlite
+  MySQL:
+    Host: 127.0.0.1
+    Port: 3306
+    Database: kitpvp
+    Username: root
+    Password: password
+```
+
 ---
 
 ### `Arena` → `ClearPotionEffectsOnJoin`
