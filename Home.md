@@ -1,3 +1,6 @@
+### Common Issues
+* ["PVP is not permitted in this region" error](https://github.com/cervinakuy/KitPvP/wiki/Common-Issues#pvp-is-not-permitted-in-this-region-message)
+
 ### Setup Tutorials
 * [Installation](https://github.com/cervinakuy/KitPvP/wiki/Installation)
 * [Creating a kit](https://github.com/cervinakuy/KitPvP/wiki/Creating-a-kit)
