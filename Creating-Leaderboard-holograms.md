@@ -23,12 +23,12 @@ As an example, this will recreate the leftmost hologram depicted in the above im
 
 1. Run `/hd create killsLeaderboard &e&lTOP KILLS`, to create the first line
 2. Add the top players:
-  * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_1% &7- &a%kitpvp_top_kills_amount_1% kills`
-  * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_2% &7- &a%kitpvp_top_kills_amount_2% kills`
-  * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_3% &7- &a%kitpvp_top_kills_amount_3% kills`
-  * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_4% &7- &a%kitpvp_top_kills_amount_4% kills`
-  * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_5% &7- &a%kitpvp_top_kills_amount_5% kills`
-  * (can be continued to add more players)
+   - Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_1% &7- &a%kitpvp_top_kills_amount_1% kills`
+   - Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_2% &7- &a%kitpvp_top_kills_amount_2% kills`
+   - Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_3% &7- &a%kitpvp_top_kills_amount_3% kills`
+   - Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_4% &7- &a%kitpvp_top_kills_amount_4% kills`
+   - Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_5% &7- &a%kitpvp_top_kills_amount_5% kills`
+   - (can be continued to add more players)
 
 Repeat for any other desired Leaderboards.
 
