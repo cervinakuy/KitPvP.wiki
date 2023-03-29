@@ -21,8 +21,8 @@ Example usage of the placeholders can be found below.
 ### Setup
 As an example, this will recreate the leftmost hologram depicted in the above image.
 
-* Run `/hd create killsLeaderboard &e&lTOP KILLS`, to create the first line
-* Add the top players:
+1. Run `/hd create killsLeaderboard &e&lTOP KILLS`, to create the first line
+2. Add the top players:
   * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_1% &7- &a%kitpvp_top_kills_amount_1% kills`
   * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_2% &7- &a%kitpvp_top_kills_amount_2% kills`
   * Run `/hd addline killsLeaderboard &b%kitpvp_top_kills_player_3% &7- &a%kitpvp_top_kills_amount_3% kills`
