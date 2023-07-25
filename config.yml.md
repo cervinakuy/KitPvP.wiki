@@ -94,14 +94,14 @@ Otherwise, besides the two default items, custom arena items can also be added. 
 * **`Kits`** - section relating to the kit item
   * **`Enabled`** - whether to give this item at all
   * **`Name`** - name of the kit item
-  * **`Material`** - the type of material used for the kit item
+  * **`Material`** - the type of material used for the kit item [Item list](https://minecraftitemids.com/)
   * **`Slot`** - inventory item slot where the kit item is given (0 is the first slot, 1 is the second slot, and so on)
   * **`Menu`** - whether to open the built-in KitPvP kit menu
   * **`Commands`** - typical [Command](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands) format, can include commands to open a menu from an external menu plugin
 * **`Leave`** - section relating to the leave item
   * **`Enabled`** - whether to give this item at all
   * **`Name`** - name of the leave item
-  * **`Material`** - the type of material used for the leave item
+  * **`Material`** - the type of material used for the leave item [Item list](https://minecraftitemids.com/)
   * **`Slot`** - inventory item slot where the leave item is given (0 is the first slot, 1 is the second slot, and so on)
   * **`BungeeCord`** - allows the leave item to send a player to a specific BungeeCord server, disable if not using BungeeCord
     * **`Server`** - the exact (including case) server name to send the player to
