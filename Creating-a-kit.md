@@ -36,6 +36,9 @@ At the top of every kit file, there is a `Kit` section. This section includes th
       * `Cooldown: 10S`
 * `Health` is the amount of max health the player will have upon kit selection. By default, this is set to 20 (full health). 1 = half a heart. To disable changing the player's health upon kit selection, simply remove remove this line altogether
 
+### Kit Commands
+Commands can optionally be executed when the kit is selected. Simply include a `Commands` section at the bottom of your kit file following the standard plugin [command format](https://github.com/cervinakuy/KitPvP/wiki/Typical-Formats#commands). An example of this feature is included at the bottom of the [Example.yml](https://github.com/cervinakuy/KitPvP/blob/6954f42c2146122c50fa16707bb8b3a3a198a0a2/src/main/resources/kits/Example.yml#L90-L92) example kit file.
+
 ### Adding the kit to the kit menu
 With the default configuration, KitPvP will automatically add a placeholder item to the menu upon kit creation. The generated section will appear as the following:
 
